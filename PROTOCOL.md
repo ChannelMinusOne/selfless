@@ -56,4 +56,11 @@ gpt-oss 20B, added after the run:
 3. **Right.** Without "it", "this" and "that" they got 5% shorter.
 4. **Wrong by the letter.** "You" went from 1 use to 4 in all. In none of them is the model talking about itself ("you need to cut off corners"). "One" went from 2.7 to 3.1 per 1,000 words, "the model" never came up.
 
+LFM2.5 1.2B Thinking, added after its run:
+
+1. **Right.** 260 right became 263, 1.0 point more (2.5 fewer to 4.5 more).
+2. **Wrong.** The thoughts got 2% shorter, not 15%.
+3. **Right.** Without "it", "this" and "that" they got 1% shorter.
+4. **Right.** "You" became twice as common (314 to 689 uses), "one" went from 876 to 1,018, "model" from 23 to 11.
+
 One change after we saw the answers, the same for every column: three answers came without the box, and now the number in the last formula counts. One was in the usual run, two in the run without a self.
