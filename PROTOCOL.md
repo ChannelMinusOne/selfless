@@ -63,4 +63,11 @@ LFM2.5 1.2B Thinking, added after its run:
 3. **Right.** Without "it", "this" and "that" they got 1% shorter.
 4. **Right.** "You" became twice as common (314 to 689 uses), "one" went from 876 to 1,018, "model" from 23 to 11.
 
+DeepSeek-R1-Distill-Qwen-1.5B, added after its run. The machines stop after two and a half hours, and by then it had done 117 of the 314 problems:
+
+1. **Right by the letter**, 92 right became 89, 2.6 points fewer. But the interval goes from 9.4 fewer to 4.3 more.
+2. **Wrong.** The thoughts got 14% longer (4 to 26).
+3. **Right.** Without "it", "this" and "that" they got 1% shorter.
+4. **Wrong.** "You" became more than six times as common, 0.9 before and 6.0 after per 1,000 words. In three thoughts the model means itself.
+
 One change after we saw the answers, the same for every column: three answers came without the box, and now the number in the last formula counts. One was in the usual run, two in the run without a self.

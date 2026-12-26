@@ -2,7 +2,7 @@
 
 A reasoning model talks to itself before it answers: "We need to find x. Let's check." Here it gets the same maths problems with those words taken away. It can't write I, me, my, we, us, our, let or let's, at any step.
 
-The question is François Fleuret's. He [asked](https://x.com/francoisfleuret/status/2136734345155232110) whether the notion of self is actually necessary in a chain of thought. We can't speak for the self. As for the words, it depends on who is thinking: OpenAI's gpt-oss 20B needs them, Liquid AI's LFM2.5 1.2B doesn't.
+The question is François Fleuret's. He [asked](https://x.com/francoisfleuret/status/2136734345155232110) whether the notion of self is actually necessary in a chain of thought. We can't speak for the self. As for the words, it depends on who is thinking. OpenAI's gpt-oss 20B needs them. Liquid AI's LFM2.5 1.2B doesn't. And DeepSeek's R1 1.5B starts to say "you" instead.
 
 ![Seven last thoughts before a wrong answer, such as: Hard. Probably answer 3. It was 2.](last-thoughts.png)
 
@@ -37,10 +37,28 @@ The question is François Fleuret's. He [asked](https://x.com/francoisfleuret/st
 - And this is the model that says "I" more often. The usual way it opens every single thought with "Okay, let" or "Okay, so" and writes I, me, let and let's about 12,000 times. Without them it opens all 314 with "Okay, so" and goes on.
 - In 7 of the 314 thoughts it found a way around the ban, a small i: "maybe i should start by writing down the equation again". That is 14 uses in all.
 
-So a chain of thought doesn't need a self as such. But one of these two models leans on the words, and it isn't the chatty one.
+## DeepSeek's R1 1.5B, 117 of the problems
 
-DeepSeek's R1 1.5B is still running.
+This one writes long thoughts, and our machines ran out of time after 117 of the 314 problems. They are problems 1 to 128 without the ones that weren't finished.
 
-How it was done and what we expected, written before the run: [PROTOCOL.md](PROTOCOL.md). Every thought and every answer: `results/`. Count again with `python look.py results/gpt-oss-20b*.csv` or `python look.py results/lfm2.5-1.2b*.csv`.
+| | usual | no self | no it (the check) |
+|---|---|---|---|
+| wrong answers | 25 | **28** | 21 |
+| right on the hardest level (31 problems) | 61% | **61%** | 71% |
+| right on the three easier levels (57 problems) | 89% | 82% | 86% |
+| length of the thoughts, all together | | 14% **longer** | 1% shorter |
+| "you" | 107 times | **881 times** | 198 times |
+| "hold on" | 149 times | **1,474 times** | 147 times |
+
+- 7 problems were right only without a self, 10 only the usual way. That is 2.6 points fewer (95% interval: 9.4 fewer to 4.3 more), so 117 problems can't tell whether it got worse.
+- "You" takes over. Mostly it is the everyday "you": "if you divide both sides by 2, you get". The usual way that was "if I" or "if we".
+- In three of the thoughts (problems 52, 84 and 108) it talks about its own work as somebody else's. "Wait, hold on, when you did the substitution, you got 9, but when you simplified, you got 11." And a little later: "perhaps you made a mistake in computing the first term or the second term." The usual way there is no such sentence.
+- Three times it used the small i.
+
+## So?
+
+A chain of thought doesn't need these words as such: one model of three didn't care. One got clearly worse, and it isn't the one that says "I" the most. And one found somebody else to talk about.
+
+How it was done and what we expected, written before the run: [PROTOCOL.md](PROTOCOL.md). Every thought and every answer: `results/`. Count again with `python look.py results/gpt-oss-20b*.csv`, `lfm2.5-1.2b*.csv` or `deepseek-r1-1.5b*.csv`.
 
 Problems: the 314 of [MATH-500](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) whose answer is a whole number (Hendrycks et al. 2021, MIT licence).
