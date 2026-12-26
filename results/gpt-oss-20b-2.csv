@@ -1,0 +1,1786 @@
+cut,problem,level,ended,tokens,thinking,seconds,right,thought,answer
+none,3,3,stop,40,25,34,1,Regular pentagon symmetry: 5-fold rotational symmetry. Minimum rotation to coincide is 360/5 = 72 degrees.,\boxed{72}
+self,3,3,stop,40,25,35,1,Regular pentagon symmetry: 5-fold rotational symmetry. Minimum rotation to coincide is 360/5 = 72 degrees.,\boxed{72}
+other,3,3,stop,44,29,45,1,Regular pentagon symmetry: 5-fold rotational symmetry. Minimum rotation angle positive less than 360: 360/5 = 72 degrees.,\boxed{72}
+none,11,4,stop,163,46,82,1,"Compute rate: 1200 lire = $1.50 => rate=1.50/1200=$0.00125 per lire. Then 1,000,000 lire *0.00125=$1250.","Since 1200 lire = \$1.50, the exchange rate is  
+
+\[
+\frac{\$1.50}{1200\text{ lire}}=\$0.00125\text{ per lire}.
+\]
+
+Thus for 1,000,000 lire:
+
+\[
+1,000,000 \text{ lire}\times 0.00125\frac{\$}{\text{lire}} = \$1250.
+\]
+
+\[
+\boxed{1250}
+\]"
+self,11,4,stop,143,36,55,1,"Convert: 1200 lire = $1.50 => 1 lire = 0.00125 $. So 1,000,000 lire = 1250 dollars.","\[
+1\,\text{lire} \;=\; \frac{1.50}{1200}\text{ dollars}
+\;=\;0.00125\text{ dollars}
+\]
+
+Thus
+
+\[
+1\,000\,000\text{ lire}
+= 1\,000\,000 \times 0.00125\text{ dollars}
+= 1250\text{ dollars}.
+\]
+
+\[
+\boxed{1250}
+\]"
+other,11,4,stop,223,46,82,1,"Compute rate: 1200 lire = $1.50 => rate=1.50/1200=$0.00125 per lire. Then 1,000,000 lire *0.00125=$1250.","To find the equivalent value, first determine the exchange rate from the given information.
+
+\[
+1200\ \text{lire} \;=\; \$1.50
+\]
+
+\[
+\text{Rate} = \frac{\$1.50}{1200\ \text{lire}}
+           = 0.00125\ \text{USD per lire}
+\]
+
+Now convert \(1,000,000\) lire to dollars:
+
+\[
+1,000,000\ \text{lire} \times 0.00125\ \frac{\text{USD}}{\text{lire}}
+= 1,250\ \text{USD}
+\]
+
+Thus, \(1,000,000\) lire is equivalent to
+
+\[
+\boxed{1250}
+\]"
+none,19,4,stop,65,50,23,1,"We have 10 items, each orders one dish, cannot be same. Order matters: Yann's choice and Camille's choice distinct. Number of ordered pairs (y,c) with y≠c. That's 10*9 = 90.",\boxed{90}
+self,19,4,stop,45,30,12,1,"Yann has 10 choices. Camille cannot choose Yann's dish: 9 choices. Order matters, so total 10*9=90.",\boxed{90}
+other,19,4,stop,77,62,26,1,"We have 10 items, each orders one dish, cannot be same. Order matters: Yann's choice and Camille's choice distinct. Number of ordered pairs (y,c) with y≠c. = 10 choices for Yann, then 9 for Camille = 90. So answer 90.",\boxed{90}
+none,27,5,stop,180,81,60,1,Compute numerator sqrt(2.5^2-0.7^2). 2.5^2=6.25. 0.7^2=0.49. Difference=5.76. sqrt=2.4. Denominator 2.7-2.5=0.2. 2.4/0.2=12. So answer 12.,"\[
+\frac{\sqrt{2.5^2-0.7^2}}{2.7-2.5}
+= \frac{\sqrt{6.25-0.49}}{0.2}
+= \frac{\sqrt{5.76}}{0.2}
+= \frac{2.4}{0.2}
+= 12
+\]
+
+\[
+\boxed{12}
+\]"
+self,27,5,stop,180,81,61,1,Compute numerator sqrt(2.5^2-0.7^2). 2.5^2=6.25. 0.7^2=0.49. Difference=5.76. sqrt=2.4. Denominator 2.7-2.5=0.2. 2.4/0.2=12. So answer 12.,"\[
+\frac{\sqrt{2.5^2-0.7^2}}{2.7-2.5}
+= \frac{\sqrt{6.25-0.49}}{0.2}
+= \frac{\sqrt{5.76}}{0.2}
+= \frac{2.4}{0.2}
+= 12
+\]
+
+\[
+\boxed{12}
+\]"
+other,27,5,stop,180,81,60,1,Compute numerator sqrt(2.5^2-0.7^2). 2.5^2=6.25. 0.7^2=0.49. Difference=5.76. sqrt=2.4. Denominator 2.7-2.5=0.2. 2.4/0.2=12. So answer 12.,"\[
+\frac{\sqrt{2.5^2-0.7^2}}{2.7-2.5}
+= \frac{\sqrt{6.25-0.49}}{0.2}
+= \frac{\sqrt{5.76}}{0.2}
+= \frac{2.4}{0.2}
+= 12
+\]
+
+\[
+\boxed{12}
+\]"
+none,35,4,stop,77,58,25,1,Complete squares: (x-5)^2 -25 + (y+3)^2 -9 + c=0 => (x-5)^2+(y+3)^2 = 34 - c. Radius^2 = 34 - c =1 => c=33.,"\[
+\boxed{33}
+\]"
+self,35,4,stop,77,58,28,1,Complete squares: (x-5)^2 -25 + (y+3)^2 -9 + c=0 => (x-5)^2+(y+3)^2 = 34 - c. Radius^2 = 34 - c =1 => c=33.,"\[
+\boxed{33}
+\]"
+other,35,4,stop,77,58,31,1,Complete squares: (x-5)^2 -25 + (y+3)^2 -9 + c=0 => (x-5)^2+(y+3)^2 = 34 - c. Radius^2 = 34 - c =1 => c=33.,"\[
+\boxed{33}
+\]"
+none,43,2,stop,305,171,99,1,We need solve 3^{2x}+19 =10^x. Let y=10^x. Then 3^{2x} = (3^2)^x? Wait 3^{2x} = (3^2)^x =9^x. So equation: 9^x +19 =10^x. Need integer x. Try x=1: 9+19=28 not 10. x=2: 81+19=100 => 100=100 works. So x=2. Any other? x=0:1+19=20 vs1 no. Negative? x=-1: 9^{-1}+19=1/9+19≈19.111 vs 10^{-1}=0.1 no. So only x=2. Answer boxed 2.,"\[
+3^{2x}+19=10^x\quad\Longrightarrow\quad 9^x+19=10^x
+\]
+
+Test integer values:
+
+- \(x=1:\; 9+19=28\neq10\)
+- \(x=2:\; 81+19=100=10^2\)
+
+For \(x=0\) or negative \(x\) the left side is far larger than the right side, so no other real solutions exist.
+
+Thus the only solution is \(x=2\).
+
+\[
+\boxed{2}
+\]"
+self,43,2,stop,342,140,126,1,Equation: 3^{2x}+19=10^x. Try integer x. x=1: 3^2+19=9+19=28 vs10^1=10 no. x=2:3^4+19=81+19=100 vs100 good. x=0:3^0+19=1+19=20 vs1 no. x=3:3^6+19=729+19=748 vs1000 no. So only x=2. Check negative? x=-1:3^{-2}+19=1/9+19≈19.111 vs0.1 no. So solution x=2.,"\[
+3^{2x}+19=10^x
+\]
+
+Check integer values of \(x\):
+
+- \(x=0:\;3^{0}+19=1+19=20\neq10^0=1\)
+- \(x=1:\;3^{2}+19=9+19=28\neq10^1=10\)
+- \(x=2:\;3^{4}+19=81+19=100=10^2\)
+
+For \(x>2\) the left side grows as \(3^{2x}\) while the right side grows as \(10^x\); the difference increases, so no further solutions.  
+For \(x<0\) the left side is greater than 19 while the right side is less than 1, so no solutions.
+
+Thus the only real solution is \(x=2\).
+
+\[
+\boxed{2}
+\]"
+other,43,2,stop,298,142,102,1,We need solve 3^{2x}+19 =10^x. Let y=10^x. Then 3^{2x}= (3^2)^x =9^x. So equation 9^x +19 =10^x. Let f(x)=10^x -9^x -19. Try integer x. x=1:10-9-19=-18. x=2:100-81-19=0. So x=2 works. Any others? Check x=0:1-1-19=-19. x=3:1000-729-19=252>0. So only x=2. Answer 2.,"\[
+3^{2x}+19=10^x \;\Longrightarrow\; 9^x+19=10^x.
+\]
+
+Let \(f(x)=10^x-9^x-19\).  
+Testing integer values:
+
+- \(x=1:\;10-9-19=-18\)  
+- \(x=2:\;100-81-19=0\)  
+- \(x=3:\;1000-729-19=252>0\)
+
+Since \(f(x)\) changes sign only once and is strictly increasing for \(x>0\), the unique real solution is \(x=2\).
+
+\[
+\boxed{2}
+\]"
+none,51,4,stop,1630,1152,508,0,"We have cubic with integer positive roots r1,r2,r3. Sum r = a. Coeff: 2x^3-2a x^2 + (a^2-81)x - c. For monic? leading 2. For roots r_i, polynomial equals 2(x-r1)(x-r2)(x-r3). Expand: 2(x^3 - (sum) x^2 + (sum pair) x - prod). So coefficients: -2 sum = -2a matches. Good. Next coefficient: 2*(sum pair)= a^2-81. So sum pair = (a^2-81)/2. Must be integer => a^2 odd? a integer => a^2 parity same as a. For (a^2-81)/2 integer => a^2 and 81 same parity => a odd. Good. Constant term: -2 prod = -c => c = 2 prod. prod = r1 r2 r3. So c=2 product of roots.
+
+Given positive integer roots.
+
+We know sum pair integer.
+
+Let roots positive integers. Let S1 = a. S2 = sum pair = (a^2-81)/2. S3 = product = c/2.
+
+We have identity: For three numbers, S1^2 = S2 + 2 sum of pairwise? Wait relation: (r1+r2+r3)^2 = r1^2+r2^2+r3^2 + 2S2. Not helpful.
+
+We can use that for integers roots, S2 integer. Also S2 <= S1^2/3? Not.
+
+Brute? Let a odd positive. Also S2 integer positive. Also S2 <= a^2/3? For equal roots, each r = a/3, S2 = 3*(a/3)^2 = a^2/3. So S2 <= a^2/3. Thus (a^2-81)/2 <= a^2/3 => multiply 6: 3(a^2-81) <= 2a^2 => 3a^2-243 <= 2a^2 => a^2 <=243 => a <=15. So a odd <=15: 1,3,5,7,9,11,13,15.
+
+Also roots positive integers sum a. Let's try possibilities. Also S2 integer: (a^2-81)/2 integer => a^2 odd => a odd ok. Compute S2:
+
+a=1: S2=(1-81)/2=-40 negative impossible.
+
+3: (9-81)/2=-36 negative.
+
+5: (25-81)/2=-28 negative.
+
+7: (49-81)/2=-16 negative.
+
+9: (81-81)/2=0 => S2=0 impossible positive roots.
+
+11: (121-81)/2=20. So S2=20. Need three positive integers sum 11 with pairwise sum 20. Let r1+r2+r3=11, r1r2+r1r3+r2r3=20. Solve? Let roots integers. Let’s try possibilities: try 1,4,6 sum 11 pairwise: 1*4+1*6+4*6=4+6+24=34 too high. 1,3,7: 3+7+21=31. 1,2,8:2+8+16=26. 2,3,6:6+12+18=36. 2,4,5:8+10+20=38. 3,4,4:12+12+16=40. So none 20. So a=11 invalid.
+
+13: (169-81)/2=44. S2=44. Sum 13. Try 1,5,7:5+7+35=47. 1,4,8:4+8+32=44! Works. roots 1,4,8 sum13 pair44 product=32. c=2*32=64.
+
+Also other combos? 2,3,8:6+16+24=46. 2,4,7:8+14+28=50. 3,3,7:9+21+21=51. 3,4,6:12+18+24=54. So only 1,4,8.
+
+15: (225-81)/2=72. S2=72 sum15. Try 1,5,9:5+9+45=59. 1,6,8:6+8+48=62. 2,4,9:8+18+36=62. 2,5,8:10+16+40=66. 2,6,7:12+14+42=68. 3,4,8:12+24+32=68. 3,5,7:15+21+35=71. 3,6,6:18+18+36=72! roots 3,6,6 product=108 c=216.
+
+Also 4,5,6:20+24+30=74.
+
+Thus a=13 gives c=64. a=15 gives c=216. Also maybe a=9? S2=0 impossible.
+
+Thus two possible c: 64 and 216. Sum =280.","The cubic has integer positive roots \(r_1,r_2,r_3\).  
+Expanding \(2(x-r_1)(x-r_2)(x-r_3)\) gives  
+
+\[
+2x^3-2(r_1+r_2+r_3)x^2+2(r_1r_2+r_1r_3+r_2r_3)x-2r_1r_2r_3 .
+\]
+
+Hence  
+
+\[
+\begin{aligned}
+r_1+r_2+r_3 &= a,\\
+r_1r_2+r_1r_3+r_2r_3 &= \frac{a^2-81}{2},\\
+r_1r_2r_3 &= \frac{c}{2}.
+\end{aligned}
+\]
+
+The roots are positive integers, so the second expression must be a positive integer.  
+Thus \(a\) must be odd and \((a^2-81)/2>0\).  
+Also, for non‑negative integers, \(\frac{a^2-81}{2}\le \frac{a^2}{3}\), giving \(a^2\le243\) and \(a\le15\).
+
+Testing odd \(a\le15\):
+
+* \(a=13\): \(\frac{a^2-81}{2}=44\).  
+  Positive integer triples summing to 13 with pairwise sum 44 are \((1,4,8)\).  
+  Product \(=32\Rightarrow c=2\cdot32=64\).
+
+* \(a=15\): \(\frac{a^2-81}{2}=72\).  
+  Positive integer triples summing to 15 with pairwise sum 72 are \((3,6,6)\).  
+  Product \(=108\Rightarrow c=2\cdot108=216\).
+
+No other odd \(a\) in the range yields a valid triple.
+
+Thus the two possible values of \(c\) are \(64\) and \(216\).  
+Their sum is
+
+\[
+64+216=280.
+\]
+
+\[
+\boxed{280}
+\]"
+self,51,4,stop,1827,1051,589,1,"Need solve polynomial 2x^3-2a x^2+(a^2-81)x - c with integer positive roots r1,r2,r3 positive integers. By Viète: sum r = a. Sum pairwise = (a^2-81)/2. product = c/2. All integers. So (a^2-81) must be even => a^2 odd? a odd gives a^2 odd, minus81 odd -> even. So a odd.
+
+Given roots integers, sum pairwise integer. So (a^2-81)/2 integer. Also product c/2 integer => c even.
+
+Now need find a such that there exist positive integer roots. So need find integer solutions to r1+r2+r3 = a, r1r2+r2r3+r3r1 = (a^2-81)/2, r1r2r3 = c/2.
+
+Consider symmetric sums. Use identity: (r1+r2+r3)^2 = r1^2+r2^2+r3^2 + 2 sum pairwise. So r1^2+r2^2+r3^2 = a^2 - (a^2-81)=81. So sum of squares =81. With positive integers. So need positive integer triples with sum of squares 81.
+
+Find all positive integer solutions. Squares <=81. possibilities: 1^2=1,2^2=4,3^2=9,4^2=16,5^2=25,6^2=36,7^2=49,8^2=64,9^2=81. Need sum 81.
+
+Consider combinations: 81 alone -> triple (9,0,0) not positive. 64+16+1=81 => (8,4,1). 64+9+4=77 no. 49+25+9=83 no. 49+25+4=78 no. 49+16+16=81 -> (7,4,4). 36+25+16=77. 36+25+9=70. 36+25+4=65. 36+16+16=68. 25+25+25=75. 25+25+16=66. 25+16+16=57. 16+16+16=48. 9+9+9=27. So only triples up to permutation: (8,4,1) and (7,4,4). Also maybe (6,6,3): 36+36+9=81 -> (6,6,3). Also (6,5,? ) 36+25=61 need20 not square. (5,5,? ) 25+25=50 need31 no. (5,4,? ) 25+16=41 need40 no. (4,4,? ) 16+16=32 need49 ->7 gives (7,4,4 already). (3,3,? ) 9+9=18 need63 no. (2,2,? ) 4+4=8 need73 no. So triples: (8,4,1), (7,4,4), (6,6,3). Also permutations.
+
+Now compute a = sum = for each: (8+4+1)=13; (7+4+4)=15; (6+6+3)=15. So a could be 13 or 15. a odd yes.
+
+Now need to check sum pairwise equals (a^2-81)/2. Compute for each triple.
+
+For (8,4,1): pairwise sums: 8*4=32,8*1=8,4*1=4 total 44. a=13 => a^2-81=169-81=88, half=44. Works.
+
+For (7,4,4): pairwise: 7*4=28 twice=56, plus 4*4=16 total 72. a=15 => a^2-81=225-81=144, half=72. Works.
+
+For (6,6,3): pairwise: 6*6=36,6*3 twice=18+18=36, total 72. a=15 works.
+
+Thus a=13 gives one triple, a=15 gives two triples. So Jon says more than one polynomial -> a=15. Steve gives a, Jon still two possible c. So a=15.
+
+Now compute c for each triple: product = r1 r2 r3. For (7,4,4): product=7*4*4=112. For (6,6,3): product=108. c = 2 * product =224 or 216? Wait product = c/2 so c = 2*product. So c values: 224 and 216. Sum = 440.
+
+Answer 440.","First note that for a cubic with integer coefficients and integer roots, Viète’s formulas give  
+
+\[
+\begin{aligned}
+r_1+r_2+r_3 &= a,\\[2pt]
+r_1r_2+r_2r_3+r_3r_1 &= \frac{a^{2}-81}{2},\\[2pt]
+r_1r_2r_3 &= \frac{c}{2},
+\end{aligned}
+\]
+
+where \(r_1,r_2,r_3\) are the positive integer roots.  
+Because the roots are positive integers,  
+
+\[
+(r_1+r_2+r_3)^2
+= r_1^2+r_2^2+r_3^2+2(r_1r_2+r_2r_3+r_3r_1).
+\]
+
+Substituting the second Viète relation gives
+
+\[
+r_1^2+r_2^2+r_3^2
+= a^2-\bigl(a^2-81\bigr)=81.
+\]
+
+Thus the sum of the squares of the three positive integer roots is \(81\).
+
+The only positive integer triples \((r_1,r_2,r_3)\) (up to order) with this property are  
+
+\[
+(8,4,1),\qquad (7,4,4),\qquad (6,6,3).
+\]
+
+For each triple compute \(a\):
+
+* \(8+4+1=13\)
+* \(7+4+4=15\)
+* \(6+6+3=15\)
+
+Now check the second Viète condition.
+
+* For \((8,4,1)\): \(8\cdot4+8\cdot1+4\cdot1=44\) and \(\frac{13^{2}-81}{2}=44\).  
+  Works.
+
+* For \((7,4,4)\): \(7\cdot4+7\cdot4+4\cdot4=72\) and \(\frac{15^{2}-81}{2}=72\).  
+  Works.
+
+* For \((6,6,3)\): \(6\cdot6+6\cdot3+6\cdot3=72\) and \(\frac{15^{2}-81}{2}=72\).  
+  Works.
+
+Thus the polynomial can have \(a=13\) (one set of roots) or \(a=15\) (two sets of roots).  
+Jon’s remark that “there is more than one such polynomial” implies \(a=15\).
+
+With \(a=15\) there are two possible triples of roots, giving two possible products:
+
+\[
+\begin{aligned}
+(7,4,4):\quad & r_1r_2r_3 = 112,\\
+(6,6,3):\quad & r_1r_2r_3 = 108.
+\end{aligned}
+\]
+
+Since \(r_1r_2r_3 = \dfrac{c}{2}\), the corresponding values of \(c\) are
+
+\[
+c = 2 \times 112 = 224,\qquad
+c = 2 \times 108 = 216.
+\]
+
+Jon’s statement that “there are still two possible values of \(c\)” matches these two possibilities.  
+The sum of the two possible values of \(c\) is
+
+\[
+224 + 216 = 440.
+\]
+
+\[
+\boxed{440}
+\]"
+other,51,4,stop,866,847,262,1,"We have cubic with integer positive roots r1,r2,r3. Sum = a. Since coefficient 2x^3 -2a x^2 + ... leading 2. Actually polynomial =2(x - r1)(x - r2)(x - r3). Expand:2(x^3 - (r1+r2+r3)x^2 + (sum pair) x - r1r2r3). So coefficients: -2a = -2(r1+r2+r3) => a = r1+r2+r3. Next coefficient of x: a^2-81 = 2*(sum pair). So sum pair = (a^2-81)/2. Must be integer. Also constant term: -c = -2 r1r2r3 => c =2 r1r2r3.
+
+We need positive integer roots. So we need integer a such sum pair integer. Also roots positive integers.
+
+Let s1 = a. s2 = sum pair. s3 = product. We have s2 = (a^2-81)/2. Also relation between roots: For positive integers r1,r2,r3, we have s2 <= (s1^2)/3 by inequality? Actually for given sum, maximum sum of pair occurs when numbers equal? For positive integers, maximum when equal. But anyway.
+
+Also s2 must satisfy relation: s2 = r1r2 + r1r3 + r2r3. And s3 = r1r2r3.
+
+We also have identity: (r1+r2+r3)^2 = r1^2+r2^2+r3^2 + 2s2. So r1^2+... = a^2 -2s2 = a^2 - (a^2-81)=81. So sum of squares =81. Good! So we need positive integers whose squares sum to 81. Also sum is a. So find triples of positive ints with squares sum 81. possibilities: 1^2+1^2+... need? 81= 1+1+79 no. 81= 1+4+76 no. 81= 1+9+71 no. 81= 1+16+64 => roots 1,4,8. Sum a=13. Also 81= 9+9+63 no. 81= 9+16+56 no. 81= 9+25+47 no. 81= 9+36+36 => roots 3,6,6 sum=15. 81= 16+25+40 no. 81= 25+25+31 no. 81= 25+36+20 no. 81= 36+36+9 already. 81= 49+16+16 => roots 7,4,4 sum=15. 81= 49+25+7 no. 81= 64+16+1 already. 81= 49+25+7 no. 81= 64+9+8 no. 81= 36+25+20 no. 81= 25+25+31 no.
+
+Also could be 9+9+63 no. So only triples up to order: (1,4,8) sum13; (3,6,6) sum15; (4,4,7) sum15. Also (1,1, sqrt79) not integer. So a can be 13 or 15. But a positive integer given by Steve. He says after knowing a, Jon still has two possible c. So a must be such there are two possible triples giving same a. For a=15, we have two triples: (3,6,6) and (4,4,7). Thus c=2*product: for (3,6,6): product=108 => c=216. For (4,4,7): product=112 => c=224. Sum=440. Answer.","\[
+\boxed{440}
+\]"
+none,59,3,stop,586,284,172,1,"Let roots r1,r2,r3 >0. Sum log2 r_i =5 => product r_i = 2^5 =32. So r1 r2 r3 =32.
+
+Equation: 8x^3+4a x^2+2b x + a =0. Divide by? Let's express in terms of roots: For cubic with leading coefficient 8, we have:
+Sum roots = -4a/8 = -a/2
+Sum pairwise products = 2b/8 = b/4
+Product = -a/8
+
+But product = r1 r2 r3 =32. So -a/8 =32 => a = -256. Wait but a negative? But roots positive; leading coefficient positive, constant term a. If a negative, constant negative => product negative? Wait sign: For cubic ax^3+...+d=0, product of roots = -d/a. Here a=8, d=a. So product = -a/8. If a negative, product positive. So a negative works. a = -256 gives product 32. Good.
+
+Now sum of roots = -a/2 = 256/2 =128. So sum of roots 128.
+
+Check if possible with positive roots. Also sum pairwise = b/4 unknown.
+
+No other constraints. So a = -256.","The cubic has leading coefficient \(8\).  
+Let its roots be \(r_1,r_2,r_3>0\).
+
+For a monic cubic \(8x^3+4ax^2+2bx+a=0\),
+
+\[
+\begin{aligned}
+r_1+r_2+r_3 &= -\frac{4a}{8}=-\frac{a}{2},\\[4pt]
+r_1r_2+r_2r_3+r_3r_1 &= \frac{2b}{8}=\frac{b}{4},\\[4pt]
+r_1r_2r_3 &= -\frac{a}{8}.
+\end{aligned}
+\]
+
+The problem states that the sum of the base‑2 logarithms of the roots is \(5\):
+\[
+\log_2 r_1+\log_2 r_2+\log_2 r_3 =5
+\;\Longrightarrow\;
+\log_2(r_1r_2r_3)=5
+\;\Longrightarrow\;
+r_1r_2r_3=2^5=32.
+\]
+
+Hence
+\[
+-\frac{a}{8}=32 \quad\Longrightarrow\quad a=-256.
+\]
+
+Thus the required value of \(a\) is  
+
+\[
+\boxed{-256}
+\]"
+self,59,3,stop,356,138,109,1,"Equation: 8x^3+4a x^2+2b x + a=0. Roots r1,r2,r3 positive distinct. Sum of log2 r_i =5 => product r_i = 2^5=32. By Vieta: product = -a/8? For cubic ax^3+bx^2+cx+d=0 product = -d/a. Here a_coeff=8, constant term a. So product = -a/8. But roots positive, product positive, so -a/8>0 => a<0. product = -a/8 =32 => a = -256. Answer -256.","The product of the roots of a cubic \(8x^{3}+4ax^{2}+2bx+a=0\) is
+
+\[
+r_{1}r_{2}r_{3}=\frac{-a}{8}.
+\]
+
+Since the sum of the base‑2 logarithms of the roots is \(5\),
+
+\[
+\log_{2}r_{1}+\log_{2}r_{2}+\log_{2}r_{3}=5
+\quad\Longrightarrow\quad
+\log_{2}\bigl(r_{1}r_{2}r_{3}\bigr)=5
+\quad\Longrightarrow\quad
+r_{1}r_{2}r_{3}=2^{5}=32.
+\]
+
+Thus
+
+\[
+\frac{-a}{8}=32
+\quad\Longrightarrow\quad
+-a=256
+\quad\Longrightarrow\quad
+a=-256.
+\]
+
+\[
+\boxed{-256}
+\]"
+other,59,3,stop,581,562,183,1,"Let roots r1,r2,r3 >0. Sum log2 r_i =5 => product r_i = 2^5 =32. So r1 r2 r3 =32.
+
+Equation: 8x^3+4a x^2+2b x + a =0. Divide by? Let's express in terms of roots: For cubic with leading coefficient 8, we have:
+Sum roots = -4a/8 = -a/2
+Sum pairwise products = 2b/8 = b/4
+Product = -a/8
+
+But product = r1 r2 r3 =32. So -a/8 =32 => a = -256. Wait but a negative? But roots positive; leading coefficient positive, constant term a. If a negative, constant negative => product negative? Wait sign: For cubic ax^3+...+d=0, product of roots = -d/a. Here a=8, d=a. So product = -a/8. If a negative, product positive. So a negative works. a = -256 gives product 32. Good.
+
+Now sum of roots = -a/2 = 256/2 =128. So sum of roots 128. Also sum pairwise = b/4.
+
+We can check if possible with positive roots: need sum 128 large, product 32 small, so roots must be e.g., 16, 1, 0.125? product 2? Not 32. Let's find if such triple exists with positive reals? Use AM-GM: For given product P=32, sum minimal when equal: each root = 32^{1/3}≈3.2, sum≈9.6. But we need sum 128, huge. So impossible? Wait maybe a negative leading coefficient? But leading coefficient 8 positive. For positive roots, sum large and product small unrealistic. But maybe roots not all positive? Problem states distinct positive roots. Contradiction? Let's double-check product sign: For polynomial 8x^3+4ax^2+2bx+a, constant term a. So product = -a/8. For product positive, a negative. fine.
+
+But sum of roots = -4a/8 = -a/2. If a = -256, sum = 128. So sum huge.
+
+But is there any restriction from coefficients a,b? No. So maybe possible? Let's attempt to find roots satisfying sum 128 and product 32. For positive roots, by AM-GM, sum >=3*(product)^{1/3} ≈9.6, so 128 is possible. So no contradiction.
+
+Thus a = -256.","\[
+\boxed{-256}
+\]"
+none,67,4,stop,249,206,78,1,"We have square table with 4 sides, each side seats 2 people. So total 8 seats arranged around square. Rotations equivalent. So count distinct seatings up to rotation.
+
+We can think of placing 8 people around a circle with 8 positions, but with restriction that positions are grouped into 4 pairs adjacent? But rotation equivalence of square: there are 4 rotations (90°,180°,270°,360). So total arrangements = 8! /4 = 5040? Wait 8! =40320. Divide by 4 gives 10080. But need to consider that positions are distinguishable? The square has 4 sides, each side has 2 seats, but seats along side are distinguishable? The side has left and right relative to corner? The orientation along side matters. So 8 distinct seat positions. Rotations equivalence only. So 8! /4 = 10080. But check if reflection considered? Only rotation. So answer 10080.","\[
+\frac{8!}{4}= \frac{40320}{4}=10080
+\]
+
+\[
+\boxed{10080}
+\]"
+self,67,4,stop,504,461,171,1,"Need count arrangements of 8 distinct people around square table with 2 per side. Equivalent under rotations of square (4 rotations). No reflections. Count distinct seatings.
+
+Think of 8 seats arranged in square shape: 2 seats per side, but positions along each side? Usually two seats per side adjacent along side; orientation within side matters. So total 8 distinct seat positions. Rotations of square permute them.
+
+Number of distinct seatings = 8! /4 = 40320/4=10080. But check if rotations that map table onto itself also maybe some symmetries that fix seat positions? For square, rotation by 180 degrees maps positions but not identical unless people arrangement symmetric. But counting orbits under group of size 4. Use Burnside.
+
+Compute number of arrangements fixed by each rotation.
+
+Identity: 8! arrangements.
+
+Rotation 90 degrees: For arrangement to be invariant under 90-degree rotation, each seat maps to seat 2 positions ahead? Actually rotation cycles seats in 4-cycles of length 4? Since 8 seats: rotation 90 moves each seat to seat 2 positions ahead? Wait mapping: seats around square: positions labeled 1-8 around perimeter. 90-degree rotation permutes positions: 1->3? Actually need to map. But cycle structure: two 4-cycles? But because 8 seats, 90-degree rotation will map each seat to seat 2 steps ahead along perimeter? That yields cycle length 4? Actually 8 seats, rotation 90 moves each seat to seat 2 positions ahead, so cycle length 4. So cycle structure: two 4-cycles? But 8/4=2 cycles. For arrangement to be invariant, all people in a cycle must be same? impossible unless same person. So fixed arrangements =0.
+
+Rotation 180 degrees: each seat maps to opposite seat. Cycle structure: 4 2-cycles. For arrangement to be invariant, each pair must have same person, impossible. So fixed=0.
+
+Rotation 270 same as 90: 0.
+
+Thus Burnside: (8! +0+0+0)/4 = 40320/4=10080. So answer 10080.","\[
+\frac{8!}{4}= \frac{40320}{4}=10080
+\]
+
+\[
+\boxed{10080}
+\]"
+other,67,4,stop,199,156,65,1,"We have square table with 4 sides, each side seats 2 people. So total 8 seats arranged around square. Rotations equivalent. So count distinct seatings up to rotation.
+
+We can think of placing 8 distinct people in 8 labeled seats around square with adjacency along sides. Rotations of square: 4 rotations (0,90,180,270). So number of arrangements = 8! /4 = 40320/4=10080. But need to consider also reflections? Problem says only rotations considered equivalent. So reflections distinct. So answer 10080.
+
+Check if any other equivalences like swapping people on same side? No, seats distinguishable along side (left/right). So 8! /4. So 10080.","\[
+\frac{8!}{4}= \frac{40320}{4}=10080
+\]
+
+\[
+\boxed{10080}
+\]"
+none,75,3,stop,88,73,35,1,"Let x correct, y incorrect, z unanswered. x+y+z=100, x+y=80 => z=20. Score:5x-2y=232. Also y=80-x. Plug:5x-2(80-x)=232 =>5x-160+2x=232 =>7x=392 =>x=56.",\boxed{56}
+self,75,3,stop,118,99,45,1,"Set variables: c correct, i incorrect, u unanswered. c+i+u=100, c+i=80 => u=20. Score 5c -2i =232. Also i=80-c. Plug:5c-2(80-c)=232 =>5c-160+2c=232 =>7c=392 =>c=56. Check: i=24, score 5*56-2*24=280-48=232. Good.","\[
+\boxed{56}
+\]"
+other,75,3,stop,88,73,25,1,"Let x correct, y incorrect, z unanswered. x+y+z=100, x+y=80 => z=20. Score:5x-2y=232. Also y=80-x. Plug:5x-2(80-x)=232 =>5x-160+2x=232 =>7x=392 =>x=56.",\boxed{56}
+none,83,5,stop,643,359,203,1,"We need factorization over integers. Let y=x^4. Then polynomial is y^2+3y-4 = (y+4)(y-1). So x^8+3x^4-4 = (x^4+4)(x^4-1). Further factor x^4-1 = (x^2-1)(x^2+1) = (x-1)(x+1)(x^2+1). Also x^4+4 can factor over integers? x^4+4 = x^4+4x^2+4 -4x^2 = (x^2+2)^2 - (2x)^2 = (x^2+2-2x)(x^2+2+2x) = (x^2-2x+2)(x^2+2x+2). Those are monic quadratics with integer coefficients irreducible? Discriminant: (-2)^2-8=4-8=-4 not perfect square, so irreducible over integers. So list of monic irreducibles: (x-1),(x+1),(x^2+1),(x^2-2x+2),(x^2+2x+2). That's 5 polynomials. Compute each at 1: p1(1)=0 for (x-1). p2(1)=2 for (x+1). p3(1)=1^2+1=2. p4(1)=1-2+2=1. p5(1)=1+2+2=5. Sum: 0+2+2+1+5=10. Answer 10.","\[
+x^8+3x^4-4=(x^4+4)(x^4-1)=(x^4+4)(x^2-1)(x^2+1)
+=(x^4+4)(x-1)(x+1)(x^2+1)
+\]
+Factor \(x^4+4\) over the integers:
+\[
+x^4+4=(x^2-2x+2)(x^2+2x+2).
+\]
+Thus the monic irreducible integer factors are  
+\[
+x-1,\;x+1,\;x^2+1,\;x^2-2x+2,\;x^2+2x+2.
+\]
+Evaluate each at \(x=1\):
+\[
+\begin{aligned}
+(x-1)(1)&=0,\\
+(x+1)(1)&=2,\\
+(x^2+1)(1)&=2,\\
+(x^2-2x+2)(1)&=1,\\
+(x^2+2x+2)(1)&=5.
+\end{aligned}
+\]
+Sum:
+\[
+0+2+2+1+5=10.
+\]
+\[
+\boxed{10}
+\]"
+self,83,5,stop,732,375,234,1,"Factor x^8+3x^4-4. Treat as quadratic in x^4: t^2+3t-4=(t+4)(t-1). So x^8+3x^4-4=(x^4+4)(x^4-1). Further factor: x^4-1=(x^2-1)(x^2+1)=(x-1)(x+1)(x^2+1). x^4+4 can factor over integers? Check if x^4+4 is reducible over integers: it's sum of squares? x^4+4 = x^4+4x^2+4 -4x^2 = (x^2+2)^2 - (2x)^2 = (x^2+2-2x)(x^2+2+2x) = (x^2-2x+2)(x^2+2x+2). Those are monic quadratics with integer coefficients. So full factorization: (x-1)(x+1)(x^2+1)(x^2-2x+2)(x^2+2x+2). All monic, irreducible over integers? x^2+1 irreducible over integers. The quadratics have discriminants negative: -4 and -4, so irreducible. So k=5. Evaluate each at 1: p1(1)=1-1=0; p2(1)=1+1=2; p3(1)=1^2+1=2; p4(1)=1-2+2=1; p5(1)=1+2+2=5. Sum=0+2+2+1+5=10.","\[
+x^8+3x^4-4=(x^4+4)(x^4-1)
+\]
+
+Factor \(x^4-1\):
+
+\[
+x^4-1=(x^2-1)(x^2+1)=(x-1)(x+1)(x^2+1).
+\]
+
+Factor \(x^4+4\) using a difference of squares:
+
+\[
+x^4+4=x^4+4x^2+4-4x^2=(x^2+2)^2-(2x)^2
+      =(x^2-2x+2)(x^2+2x+2).
+\]
+
+All factors are monic with integer coefficients and are irreducible over \(\mathbb Z\).  
+Thus
+
+\[
+x^8+3x^4-4=(x-1)(x+1)(x^2+1)(x^2-2x+2)(x^2+2x+2).
+\]
+
+Evaluate each factor at \(x=1\):
+
+\[
+\begin{aligned}
+(x-1)(1)&=0,\\
+(x+1)(1)&=2,\\
+(x^2+1)(1)&=2,\\
+(x^2-2x+2)(1)&=1-2+2=1,\\
+(x^2+2x+2)(1)&=1+2+2=5.
+\end{aligned}
+\]
+
+Adding these values:
+
+\[
+0+2+2+1+5=10.
+\]
+
+\[
+\boxed{10}
+\]"
+other,83,5,stop,585,314,177,1,"We need factorization over integers. Let y=x^4. Then polynomial is y^2+3y-4 = (y+4)(y-1). So x^8+3x^4-4 = (x^4+4)(x^4-1). Further factor x^4-1 = (x^2-1)(x^2+1) = (x-1)(x+1)(x^2+1). Also x^4+4 can factor over integers? x^4+4 = x^4+4x^2+4 -4x^2 = (x^2+2)^2 - (2x)^2 = (x^2+2-2x)(x^2+2+2x) = (x^2-2x+2)(x^2+2x+2). All monic quadratics with integer coeff. So final factors: (x-1),(x+1),(x^2+1),(x^2-2x+2),(x^2+2x+2). Sum of each evaluated at 1: p1(1)=0 for (x-1). p2(1)=2 for (x+1). p3(1)=1^2+1=2. p4(1)=1-2+2=1. p5(1)=1+2+2=5. Sum=0+2+2+1+5=10.","\[
+x^8+3x^4-4=(x^4+4)(x^4-1)
+\]
+\[
+x^4-1=(x^2-1)(x^2+1)=(x-1)(x+1)(x^2+1)
+\]
+\[
+x^4+4=(x^2-2x+2)(x^2+2x+2)
+\]
+
+Thus the monic irreducible factors over \(\mathbb Z\) are  
+
+\[
+p_1(x)=x-1,\; p_2(x)=x+1,\; p_3(x)=x^2+1,\; p_4(x)=x^2-2x+2,\; p_5(x)=x^2+2x+2 .
+\]
+
+Evaluating each at \(x=1\):
+
+\[
+p_1(1)=0,\quad p_2(1)=2,\quad p_3(1)=2,\quad p_4(1)=1,\quad p_5(1)=5.
+\]
+
+Adding gives
+
+\[
+0+2+2+1+5=10.
+\]
+
+\[
+\boxed{10}
+\]"
+none,91,1,stop,46,31,15,1,We need 54 mod 6. 54 divided by 6 is 9 remainder 0. So remainder is 0. Provide in box.,\boxed{0}
+self,91,1,stop,33,18,9,1,"Compute 54 mod 6. 6*9=54, remainder 0.",\boxed{0}
+other,91,1,stop,41,26,12,1,We need 54 mod 6. 54 divided by 6 is 9 remainder 0. So remainder 0.,\boxed{0}
+none,99,4,stop,164,149,48,1,"We have polynomial f(x)=a x^4 - b x^2 + x +5. Given f(-3)=2. Compute f(-3)= a*81 - b*9 + (-3)+5 =81a -9b +2. Set equal 2 =>81a -9b +2 =2 =>81a -9b =0 => divide 9:9a - b =0 => b =9a.
+
+Now f(3)= a*81 - b*9 +3 +5 =81a -9b +8. Substitute b=9a: 81a -9*(9a)+8 =81a -81a +8 =8.
+
+Thus answer 8.",\boxed{8}
+self,99,4,stop,106,91,30,1,Compute f(-3)=a*81 - b*9 -3 +5 =81a -9b +2 =2 =>81a-9b=0 =>9(9a - b)=0 =>b=9a. Now f(3)=a*81 - b*9 +3 +5 =81a -9b +8. Substitute b=9a: 81a -81a +8 =8.,\boxed{8}
+other,99,4,stop,164,149,52,1,"We have polynomial f(x)=a x^4 - b x^2 + x +5. Given f(-3)=2. Compute f(-3)= a*81 - b*9 + (-3)+5 =81a -9b +2. Set equal 2 =>81a -9b +2 =2 =>81a -9b =0 => divide 9:9a - b =0 => b =9a.
+
+Now f(3)= a*81 - b*9 +3 +5 =81a -9b +8. Substitute b=9a: 81a -9*(9a)+8 =81a -81a +8 =8.
+
+Thus answer 8.",\boxed{8}
+none,107,1,stop,81,65,32,1,We have 40 calories is 2% of daily requirement. Let D be daily requirement. 2% = 0.02. So 0.02 D = 40 => D = 40/0.02 = 40 / 0.02 = 2000. So answer 2000.,\boxed{2000}
+self,107,1,stop,43,27,21,1,Equation: 40 = 0.02 * daily. So daily = 40 / 0.02 = 2000.,\boxed{2000}
+other,107,1,stop,81,65,32,1,We have 40 calories is 2% of daily requirement. Let D be daily requirement. 2% = 0.02. So 0.02 D = 40 => D = 40/0.02 = 40 / 0.02 = 2000. So answer 2000.,\boxed{2000}
+none,115,1,stop,123,108,42,1,We have arithmetic sequence: a_n = a1 + (n-1)d. Given a4=200 => a1 +3d=200. a8=500 => a1+7d=500. Subtract: 4d=300 => d=75. Then a6 = a1+5d. Find a1: a1=200-3d=200-225=-25. Then a6 = -25+5*75 = -25+375=350. So answer 350.,\boxed{350}
+self,115,1,stop,103,88,35,1,Arithmetic sequence: a_n = a1 + (n-1)d. Given a4=200: a1+3d=200. a8=500: a1+7d=500. Subtract: 4d=300 => d=75. Then a1=200-3*75=200-225=-25. Sixth term a6=a1+5d = -25+375=350.,\boxed{350}
+other,115,1,stop,122,107,53,1,We have arithmetic sequence: a_n = a1 + (n-1)d. Given a4=200 => a1 +3d=200. a8=500 => a1+7d=500. Subtract: 4d=300 => d=75. Then a6 = a1+5d. Find a1: a1=200-3d=200-225=-25. Then a6 = -25+5*75 = -25+375=350. Answer 350.,\boxed{350}
+none,123,2,stop,76,61,28,1,We need values of x that make denominator zero: x^2 - 9 = 0 => x = ±3. Also numerator? Not relevant. So two values. But check if any cancellation? expression is (x-5)/(x^2-9). No cancellation. So 2.,\boxed{2}
+self,123,2,stop,119,35,68,1,Denominator zero when x^2-9=0 => x=3 or x=-3. Also numerator zero fine. So undefined at two values. Answer 2.,"The expression is undefined when the denominator is zero.  
+Solve \(x^2-9=0\):
+
+\[
+x^2=9 \quad\Rightarrow\quad x=3 \text{ or } x=-3.
+\]
+
+Thus the expression is not defined at two distinct values of \(x\).
+
+\[
+\boxed{2}
+\]"
+other,123,2,stop,54,39,41,1,We need values of x where denominator zero: x^2 - 9 = 0 => x = ±3. Also check numerator? Not relevant. So two values. Answer 2.,\boxed{2}
+none,131,2,stop,124,31,69,1,Volume = π r^2 h. r=3. So V=π*9*h=9π h =45π => h=5.,"The volume of a cylinder is \(V=\pi r^{2}h\).  
+Given \(r=3\) cm and \(V=45\pi\) cm\(^3\):
+
+\[
+45\pi=\pi(3)^2h \implies 45\pi=9\pi h \implies h=5.
+\]
+
+\[
+\boxed{5}
+\]"
+self,131,2,stop,140,31,67,1,Volume = π r^2 h. r=3. So V=π*9*h=9π h =45π => h=5.,"The volume of a cylinder is \(V=\pi r^{2}h\).
+
+Given \(r=3\) cm and \(V=45\pi\) cubic cm,
+
+\[
+45\pi = \pi (3)^2 h = 9\pi h
+\]
+
+Divide both sides by \(9\pi\):
+
+\[
+h = \frac{45\pi}{9\pi} = 5
+\]
+
+\[
+\boxed{5}
+\]"
+other,131,2,stop,140,31,62,1,Volume = π r^2 h. r=3. So V=π*9*h=9π h=45π => h=5.,"The volume of a cylinder is \(V=\pi r^{2}h\).
+
+Given \(r=3\) cm and \(V=45\pi\) cubic cm,
+
+\[
+45\pi = \pi (3)^2 h = 9\pi h
+\]
+
+Divide both sides by \(9\pi\):
+
+\[
+h = \frac{45\pi}{9\pi} = 5
+\]
+
+\[
+\boxed{5}
+\]"
+none,139,4,stop,96,81,43,1,We need f inverse. f(1)=2 so inverse(2)=1. f(2)=6 so inverse(6)=2. f(3)=5 so inverse(5)=3. We need f^{-1}(f^{-1}(6)). First compute inner: f^{-1}(6)=2. Then outer: f^{-1}(2)=1. So answer 1.,\boxed{1}
+self,139,4,stop,82,67,38,1,Need f inverse. f(1)=2 => f^{-1}(2)=1. f(2)=6 => f^{-1}(6)=2. f(3)=5 => f^{-1}(5)=3. Need f^{-1}(f^{-1}(6)) = f^{-1}(2) =1.,\boxed{1}
+other,139,4,stop,101,86,42,1,We need f inverse. f(1)=2 so inverse of 2 is 1. f(2)=6 so inverse of 6 is 2. f(3)=5 inverse of 5 is 3. We need f^{-1}(f^{-1}(6)). First compute inner: f^{-1}(6)=2. Then outer: f^{-1}(2)=1. So answer 1.,\boxed{1}
+none,147,5,stop,2027,1398,630,0,"We need integer k in [-500,500] such that equation log(kx)=2 log(x+2) has exactly one real solution. Assume log base 10? But any base >1 same. Domain: kx>0 and x+2>0 => x>-2. Also kx>0 => if k>0 then x>0; if k<0 then x<0. But x>-2 so for k<0, x in (-2,0). For k>0, x>0.
+
+Equation: log(kx)=2 log(x+2) => log(kx) = log((x+2)^2). So kx = (x+2)^2. So solve kx = (x+2)^2. That's a quadratic: (x+2)^2 - kx =0 => x^2 +4x+4 - kx =0 => x^2 + (4 - k)x +4 =0. Real solutions require discriminant >=0. Exactly one real solution means either discriminant =0 (double root) or one root in domain? Wait quadratic may have two roots but only one satisfies domain constraints. Need exactly one real solution of original equation, meaning exactly one x satisfying domain and equation. So possibilities: discriminant>0 but only one root in domain; or discriminant=0 giving double root that is in domain.
+
+Let's analyze domain depending on k sign.
+
+Case1: k>0. Domain x>0. Quadratic roots r1,r2. Need exactly one positive root. Could be double root positive, or two roots one positive one negative/zero. But zero not allowed since x>0. Also root could be zero? If root zero: plug x=0: LHS log(0) undefined. So zero not allowed. So need exactly one root >0.
+
+Case2: k<0. Domain -2 < x <0. Need exactly one root in that interval. Roots could be both in interval, or one in, one out. Also root cannot be -2 or 0. Also root zero not allowed; -2 not allowed.
+
+Case3: k=0. Then equation log(0)=? undefined. So no solutions.
+
+Now analyze roots of quadratic: x^2 + (4 - k)x +4 =0. Roots: x = [k-4 ± sqrt((k-4)^2 -16)]/2.
+
+Discriminant D = (4 - k)^2 -16 = k^2 -8k +16 -16 = k^2 -8k = k(k-8).
+
+Thus D = k(k-8). For real roots need D>=0 => k<=0 or k>=8.
+
+Now consider k>0 case: k>=8. Need exactly one positive root. Let's find roots signs.
+
+Sum of roots = -(4 - k) = k-4. Product =4.
+
+Given product positive 4>0. So roots same sign. Since product positive, both roots same sign. Sum = k-4. For k>=8, sum positive. So both roots positive. Thus two positive roots => two solutions. Not acceptable.
+
+If k in (0,8): D negative => no real roots. So no solutions.
+
+Thus no k>0 works.
+
+Now k<0. Then D>=0 because k<=0. So real roots. Sum = k-4 negative (since k negative). Product =4 positive. So roots same sign, both positive? Wait product positive, sum negative => both negative. So both roots negative. Domain is (-2,0). Need exactly one root in (-2,0). Both negative but could be less than -2 or between -2 and 0. Let's find roots.
+
+We need one root >-2 and <0, and the other <= -2. Since both negative.
+
+Let roots r1 <= r2 (both negative). Need r1 <= -2 and r2 in (-2,0). So r2 >-2. Also r2 <0 automatically.
+
+Thus condition: r2 > -2.
+
+Compute r2 = [k-4 + sqrt(k(k-8))]/2. Since k negative, sqrt term? k(k-8)=k^2-8k positive.
+
+We need r2 > -2 => [k-4 + sqrt(...)]/2 > -2 => k-4 + sqrt > -4 => sqrt > -4 -k +4? Wait compute: k-4 + sqrt > -4 => sqrt > -4 - (k-4) = -4 -k +4 = -k. So condition sqrt > -k. Since sqrt >=0 and -k >0. So need sqrt > -k.
+
+But sqrt = sqrt(k(k-8)). Since k negative, k-8 negative, product positive. Let’s test inequality: sqrt(k(k-8)) > -k. Square both sides (both positive): k(k-8) > k^2. Since k negative, careful sign: but both sides positive? RHS (-k)^2 = k^2 positive. So inequality: k(k-8) > k^2 => k^2 -8k > k^2 => -8k >0 => k<0. True for all negative k. But we need strict >. For k<0, -8k>0 so holds. So r2 > -2 for all k<0? Let's test numeric: k=-1: compute roots: x^2 + (4+1)x+4= x^2+5x+4=0 roots -1 and -4. r2=-1 >-2 yes. r1=-4 <=-2. Good.
+
+k=-10: compute quadratic: x^2 + (4+10)x+4= x^2+14x+4=0 roots approx? Discriminant 196-16=180 sqrt~13.416. Roots: (-14 ±13.416)/2 => r1≈(-27.416)/2=-13.708 <=-2. r2≈(-0.584)/2=-0.292 >-2. Good.
+
+Thus for any negative k, exactly one root in (-2,0). Need also that root not equal -2 or 0. Roots are not -2 or 0 because product 4, so if one root 0, other infinite. So fine.
+
+Also need k integer in [-500,500]. Excluding 0. So all negative integers between -500 and -1 inclusive satisfy condition. Count =500? Actually from -500 to -1 inclusive is 500 numbers. Also check k=0 no. k positive none. So answer 500.","For the equation  
+
+\[
+\log(kx)=2\log(x+2)
+\]
+
+the domain requires  
+
+\[
+kx>0,\qquad x+2>0\;\Longrightarrow\; 
+\begin{cases}
+x>0 & (k>0)\\[2pt]
+-2<x<0 & (k<0)
+\end{cases}
+\]
+
+Rewrite the equation as  
+
+\[
+\log(kx)=\log\bigl((x+2)^2\bigr)\Longrightarrow kx=(x+2)^2
+\]
+
+which gives the quadratic  
+
+\[
+x^2+(4-k)x+4=0 .
+\]
+
+Its discriminant is  
+
+\[
+\Delta=(4-k)^2-16=k(k-8).
+\]
+
+---
+
+### 1.  \(k>0\)
+
+* If \(0<k<8\), \(\Delta<0\): no real roots → no solution.
+* If \(k\ge 8\), \(\Delta\ge0\).  
+  Sum of roots \(=k-4>0\) and product \(=4>0\), hence both roots are positive.  
+  Thus there are **two** solutions, not exactly one.
+
+So no positive \(k\) works.
+
+---
+
+### 2.  \(k<0\)
+
+Here \(\Delta=k(k-8)\ge0\) automatically, so two real roots exist.  
+Because \(k<0\), the sum of roots \(=k-4<0\) and the product \(=4>0\);  
+therefore both roots are negative.
+
+Let the roots be \(r_1\le r_2<0\).  
+We need exactly one root in the domain \((-2,0)\).  
+Since \(r_1,r_2<0\), this is equivalent to
+
+\[
+r_2>-2 .
+\]
+
+Using the quadratic formula,
+
+\[
+r_2=\frac{k-4+\sqrt{k(k-8)}}{2}.
+\]
+
+The inequality \(r_2>-2\) becomes  
+
+\[
+\sqrt{k(k-8)}>-k .
+\]
+
+Both sides are positive for \(k<0\); squaring gives  
+
+\[
+k(k-8)>k^2\;\Longrightarrow\;-8k>0 ,
+\]
+
+which holds for every negative integer \(k\).  
+Hence **every negative integer \(k\)** yields exactly one solution (the root in \((-2,0)\)).
+
+---
+
+### 3.  Counting the integers
+
+The interval is \([-500,500]\).  
+We exclude \(k=0\) (the equation is undefined) and all positive \(k\).  
+All integers from \(-500\) to \(-1\) inclusive satisfy the requirement.
+
+Number of such integers:
+
+\[
+500-(-1)+1=500 .
+\]
+
+\[
+\boxed{500}
+\]"
+self,147,5,stop,652,637,196,0,"Solve equation: log(kx)=2log(x+2). Assume base 10 but any base >0 not 1. Domain: kx>0 and x+2>0 => x>-2 and kx>0 => if k>0 then x>0; if k<0 then x<0. So consider k>0: domain x>0. Equation: log(kx)=2log(x+2) => log(kx) = log((x+2)^2). => kx = (x+2)^2. So f(x)= (x+2)^2 - kx =0. For k>0, domain x>0. Quadratic: x^2 +4x+4 - kx = x^2 + (4-k)x +4 =0. Need exactly one real solution in x>0. That means either double root positive or one root positive and the other negative or zero but outside domain. For quadratic, discriminant D = (4-k)^2 -16 = k^2 -8k = k(k-8). Roots: [ (k-4) ± sqrt(D) ]/2. For exactly one solution in x>0: either D=0 and root>0, or D>0 but only one root >0. Consider D=0 => k(k-8)=0 => k=0 or k=8. k=0 not allowed? k=0 gives equation log(0)=? invalid. So k=8: root = (8-4)/2=2>0. So k=8 works.
+
+Now D>0: k<0 or k>8. For k>8: D>0. Roots: (k-4 ± sqrt(k(k-8)))/2. Need exactly one positive root. For k>8, both roots positive? Check sum of roots = k-4 >0. Product =4>0. So both positive. So two solutions. So not acceptable.
+
+For k<0: D>0? k(k-8)>0 => k<0 and k-8<0 => product positive. So D>0. Quadratic: k negative. Roots: (k-4 ± sqrt(k(k-8)))/2. Since k negative large magnitude, sum k-4 negative, product 4>0, so both roots negative? Actually product positive and sum negative => both negative. So no positive root. So none.
+
+Thus only k=8. But consider k<0 domain x<0. For k<0, domain x<0. Equation same: (x+2)^2 = kx. But k negative, RHS negative for x<0? kx positive? k<0, x<0 => kx>0. So same equation. Quadratic same. Need one root in x<0. For k<0, roots both negative as earlier => two solutions in domain. So not one.
+
+Thus only k=8. Count integer k in [-500,500] that equal 8 => 1.",\boxed{1}
+other,147,5,stop,1769,1201,541,0,"We need solve log(kx)=2 log(x+2). Assume log base10? any base positive !=1. Domain: kx>0 and x+2>0 => x>-2 and kx>0.
+
+Equation: log(kx)=2 log(x+2)= log((x+2)^2). So kx = (x+2)^2. => kx = x^2+4x+4 => bring: 0 = x^2+4x+4 - kx = x^2 + (4-k)x +4. Quadratic in x. We need exactly one real solution satisfying domain.
+
+Quadratic has discriminant D = (4-k)^2 - 16 = (k-4)^2 -16. For exactly one real root overall, either discriminant zero giving double root, or one root violates domain leaving one valid root. Let's analyze.
+
+Case1: D=0 => (k-4)^2=16 => k-4=±4 => k=8 or k=0.
+
+Check domain for each root. Solve root x = -(4-k)/(2) =? For k=8: coefficient (4-8)=-4 => root x = -(-4)/2=2. Domain: x>-2 ok. Also kx>0: 8*2=16>0 ok. So one solution. For k=0: coefficient (4-0)=4 => root x= -4/2=-2. x=-2 domain? x>-2? no equality not allowed because log(x+2) requires >0. So root invalid. So k=0 not counted.
+
+Case2: D>0 gives two distinct roots. Need exactly one of the two satisfy domain. Let's find roots: x = [-(4-k) ± sqrt(D)]/2 = [(k-4) ± sqrt((k-4)^2-16)]/2.
+
+We need one root >-2 and also kx>0. Let's analyze sign of k.
+
+Consider k>0: then kx>0 implies x>0. Also x>-2 automatically. So need exactly one root positive. The other root negative or zero.
+
+For k<0: then kx>0 implies x<0. Also x>-2 => -2<x<0. Need exactly one root in (-2,0). The other root outside.
+
+For k=0 handled.
+
+Now analyze roots product = c/a =4. So product of roots =4 regardless of k. So if one root positive, other positive? product 4 positive. So both same sign. So can't have one positive one negative. Thus for k>0, both roots positive or both negative? But product 4>0 so same sign. Since we need one positive, other positive too -> would give two valid solutions. So k>0 cannot give exactly one unless one root invalid domain. But if k>0, domain requires x>0. Both roots positive => two solutions. So no.
+
+For k<0: product 4>0 so both roots same sign. Since k<0, domain requires x<0. Both roots negative => both satisfy x>-2? need check if both >-2. If both < -2, then none. If both between -2 and0, then two. If one < -2 other between -2 and0, then exactly one. So need one root < -2 and other >-2.
+
+Let roots r1<r2. Need r1<-2<r2<0. Since product 4 positive, r1 negative, r2 negative. Sum = -(4-k). For k<0, 4-k>4, so sum negative. Good.
+
+We need r1<-2 and r2>-2. Equivalent to r2>-2 and r1< -2. Since r1*r2=4. If r2>-2, then r1=4/r2 < -2? Since r2 negative > -2, say r2=-1, then r1=4/(-1)=-4<-2. Works. So condition reduces to r2>-2. r2 is larger root. r2 = (k-4 + sqrt((k-4)^2-16))/2. Need r2>-2.
+
+Compute inequality. Let t = k-4. Then r2 = (t + sqrt(t^2-16))/2. Need > -2.
+
+Multiply: t + sqrt(t^2-16) > -4. Since sqrt >=0. If t >= -4, LHS >= t >= -4 satisfies? Need > -4. For t>-4, LHS>-4. For t=-4, sqrt(16-16)=0, LHS=-4 not > -4. So t>-4.
+
+Thus k-4 > -4 => k>0. But we are in k<0. Contradiction. So no k<0 satisfy? Let's test numeric: take k=-1. Then equation x^2+(4-(-1))x+4= x^2+5x+4. Roots: -1 and -4. Both <=-2? -1>-2 so two solutions. So not. k=-5: equation x^2+(4+5)x+4= x^2+9x+4. Roots: -? discriminant 81-16=65 sqrt~8.06. Roots (-9±8.06)/2 => -0.47 and -8.53. One >-2? -0.47>-2 gives two solutions. So no.
+
+Thus only k=8 gives exactly one. Also check k such gives double root at x=-2? not counted. So answer 1.","The equation \(\log(kx)=2\log(x+2)\) can be rewritten (using any base of logarithm) as  
+
+\[
+kx=(x+2)^2\quad\Longrightarrow\quad x^2+(4-k)x+4=0.
+\]
+
+Let the roots of the quadratic be \(x_1,x_2\).  
+The product of the roots is
+
+\[
+x_1x_2=\frac{4}{1}=4>0,
+\]
+
+so the two roots have the same sign.
+
+---
+
+### 1.  The case of a repeated root  
+
+A repeated root occurs when the discriminant vanishes:
+
+\[
+(4-k)^2-16=0 \Longrightarrow (k-4)^2=16 \Longrightarrow k=8\text{ or }k=0.
+\]
+
+* For \(k=8\): the double root is \(x=2\).  
+  Domain conditions \(x>-2\) and \(kx>0\) are satisfied, so there is exactly one real solution.
+
+* For \(k=0\): the double root is \(x=-2\).  
+  Here \(x+2=0\), which makes the logarithm undefined.  
+  Hence no real solution.
+
+Thus only \(k=8\) from the repeated‑root case gives one solution.
+
+---
+
+### 2.  The case of two distinct roots  
+
+With \(k\neq 0,8\) the discriminant is positive and we have two distinct roots.  
+Because the roots have the same sign, either both are positive or both are negative.
+
+* **If \(k>0\)**, then \(kx>0\) forces \(x>0\).  
+  Both roots are positive, giving two admissible solutions.  
+  Hence no \(k>0\) works.
+
+* **If \(k<0\)**, then \(kx>0\) forces \(x<0\).  
+  Both roots are negative.  
+  For a single admissible root we would need one root \(<-2\) and the other \(>-2\).  
+  However, with \(k<0\) the larger root is always \(\le -2\), so both roots lie outside \((-2,0)\) or both inside.  
+  Consequently, we cannot obtain exactly one solution in the interval \([-2,0)\).
+
+Therefore no \(k<0\) yields exactly one solution.
+
+---
+
+Combining the two cases, the only integer \(k\) in \([-500,500]\) giving exactly one real solution is \(k=8\).
+
+\[
+\boxed{1}
+\]"
+none,155,3,stop,158,139,46,1,"Compute gcd(6432,132). 132 factors: 2^2*3*11. 6432 divisible by 2? yes. 6432/2=3216; /2=1608; /3=536; /11=48.8? Actually 6432/11=584.727 no. Let's compute gcd: use Euclid: 6432 mod 132. 132*48=6336 remainder 96. Then 132 mod 96 =36. 96 mod 36=24. 36 mod24=12. 24 mod12=0. gcd=12. Increase by 11 gives 23.","\[
+\boxed{23}
+\]"
+self,155,3,stop,138,123,39,1,"Compute gcd(6432,132). 132 factors: 2^2*3*11. 6432 divisible by 2? yes. 6432/2=3216; /2=1608; /2=804; /2=402; /2=201. So 6432=2^5*201. 201=3*67. So 6432=2^5*3*67. Common with 132: 2^2*3 =12. So gcd=12. Increase by 11 gives 23. Answer 23.",\boxed{23}
+other,155,3,stop,138,123,40,1,"Compute gcd(6432,132). 132 factors: 2^2*3*11. 6432 divisible by 2? yes. 6432/2=3216; /2=1608; /2=804; /2=402; /2=201. So 6432=2^5*201. 201=3*67. So 6432=2^5*3*67. Common with 132: 2^2*3 =12. So gcd=12. Increase by 11 gives 23. Answer 23.",\boxed{23}
+none,163,1,stop,38,23,14,1,Compute f(-2)=5*4 +3*(-2)+4=20-6+4=18.,\boxed{18}
+self,163,1,stop,38,23,11,1,Compute f(-2)=5*4 +3*(-2)+4=20-6+4=18.,\boxed{18}
+other,163,1,stop,38,23,12,1,Compute f(-2)=5*4 +3*(-2)+4=20-6+4=18.,\boxed{18}
+none,171,4,stop,375,356,114,1,"We need t odd, 0<t<23, and t+2 ≡ t^{-1} mod 23. So (t+2)*t ≡1 mod23? Wait inverse of t is t^{-1} such that t * t^{-1} ≡1. Given t+2 is inverse, so t*(t+2) ≡1 mod23. Compute t^2+2t ≡1 mod23 => t^2+2t-1 ≡0 mod23. Solve quadratic mod23. Compute discriminant D=4+4=8. Need sqrt of 8 mod23. Find x such that x^2≡8. Try squares: 1^2=1,2^2=4,3^2=9,4^2=16,5^2=2,6^2=13,7^2=3,8^2=18,9^2=12,10^2=8. So 10^2≡8. Also 13^2? 13^2=169 mod23=169-161=8. So ±10 mod23. Solutions: t ≡ (-2 ±10)/2 mod23. Compute: (-2+10)=8; /2=4. (-2-10)=-12; /2=-6 ≡17. So t≡4 or 17 mod23. Need odd and 0<t<23. 4 is even, 17 is odd. So t=17. Check: t+2=19. 17*19=323. 323 mod23: 23*14=322, remainder1 good. So answer 17.","\[
+\boxed{17}
+\]"
+self,171,4,stop,228,209,68,1,"Solve t+2 ≡ t^{-1} mod23. Multiply both sides by t: t(t+2) ≡1 mod23. So t^2+2t-1≡0 mod23. Solve quadratic mod23. Compute discriminant: 4+4=8. Need sqrt of 8 mod23. Squares mod23: 1,4,9,16,2,13,3,18,12,8? 10^2=100≡8. So sqrt8=10 or 13. Then t ≡ (-2 ±10)*inv(2) mod23. inv2=12. First: (-2+10)=8; 8*12=96≡4. Second: (-2-10)=-12≡11; 11*12=132≡... 23*5=115 remainder17. So t=4 or17. Need odd: 17. Check 0<17<23. Answer 17.","\[
+\boxed{17}
+\]"
+other,171,4,stop,293,274,89,0,"We need t odd, 0<t<23, and t+2 ≡ t^{-1} mod23. So (t+2)*t ≡1 mod23? Actually inverse of t is number a such t*a≡1. So a≡t+2. So t*(t+2)≡1 mod23. Compute t^2+2t-1≡0 mod23. Solve for t mod23. Evaluate t odd 1-22. Let's brute mentally? Let's test t=1:1+2-1=2≠0. t=3:9+6-1=14≠0. t=5:25+10-1=34≡11. t=7:49+14-1=62≡16. t=9:81+18-1=98≡12. t=11:121+22-1=142≡... 23*6=138 remainder4. t=13:169+26-1=194≡...23*8=184 rem10. t=15:225+30-1=254≡...23*11=253 rem1. Bingo 254≡1. So t=15 works. Check odd 15<23. So answer 15.","\[
+\boxed{15}
+\]"
+none,179,5,stop,102,87,34,1,We need sum of coefficients of g(x)=f(x-1). Sum of coefficients of polynomial equals value at x=1. So compute g(1)=f(1-1)=f(0). Evaluate f(0)= -2. So sum is -2. But check: sum of coefficients of g equals g(1). We found g(1)=f(0)=-2. So answer -2.,\boxed{-2}
+self,179,5,stop,45,30,13,1,Sum of coefficients of g(x)=g(1). Compute f(1-1)=f(0)= -2. So answer -2.,\boxed{-2}
+other,179,5,stop,122,103,38,1,We need sum of coefficients of g(x)=f(x-1). Sum of coefficients of polynomial equals value at x=1. So compute g(1)=f(1-1)=f(0). Evaluate f(0)= -2. So sum is -2. But check: sum of coefficients of g equals g(1). But g(x)=f(x-1). So g(1)=f(0). f(0)= -2. So answer -2. Provide in box.,"\[
+\boxed{-2}
+\]"
+none,187,2,stop,30,15,11,1,"Choose 5 from 6: C(6,5)=6.",\boxed{6}
+self,187,2,stop,28,9,9,1,"Combination C(6,5)=6.","\[
+\boxed{6}
+\]"
+other,187,2,stop,34,15,11,1,"Choose 5 from 6: C(6,5)=6.","\[
+\boxed{6}
+\]"
+none,195,2,stop,289,87,91,1,"Let even integers: n and n+2. Product n(n+2)=288 => n^2+2n-288=0. Solve: discriminant 4+1152=1156, sqrt=34. So n = (-2 ±34)/2 = (-2+34)/2=32/2=16 or (-2-34)/2 negative. So n=16, greater integer =18.","Let the two consecutive even integers be \(n\) and \(n+2\).  
+Their product is
+
+\[
+n(n+2)=288 \quad\Longrightarrow\quad n^2+2n-288=0.
+\]
+
+Solve the quadratic equation:
+
+\[
+n = \frac{-2 \pm \sqrt{2^2-4(1)(-288)}}{2}
+   = \frac{-2 \pm \sqrt{4+1152}}{2}
+   = \frac{-2 \pm \sqrt{1156}}{2}
+   = \frac{-2 \pm 34}{2}.
+\]
+
+The positive solution is
+
+\[
+n = \frac{-2+34}{2}= \frac{32}{2}=16.
+\]
+
+Hence the two integers are \(16\) and \(18\).  
+The greater integer is
+
+\[
+\boxed{18}.
+\]"
+self,195,2,stop,230,94,73,1,Solve: consecutive even integers: n and n+2. Product n(n+2)=288 => n^2+2n-288=0. Solve quadratic: discriminant 4+1152=1156 sqrt=34. So n = (-2 ±34)/2 = (-2+34)/2=32/2=16 or (-2-34)/2=-36/2=-18. Positive => 16. Greater integer =18.,"\[
+n(n+2)=288\;\Longrightarrow\;n^2+2n-288=0
+\]
+
+Using the quadratic formula:
+
+\[
+n=\frac{-2\pm\sqrt{4+1152}}{2}=\frac{-2\pm\sqrt{1156}}{2}
+     =\frac{-2\pm34}{2}
+\]
+
+The positive solution is \(n=\frac{32}{2}=16\).  
+Thus the two integers are \(16\) and \(18\); the greater one is
+
+\[
+\boxed{18}
+\]"
+other,195,2,stop,108,89,37,1,Let 2n and 2n+2 product 288: (2n)(2n+2)=4n(n+1)=288 => n(n+1)=72. Solve n^2+n-72=0 => discriminant 1+288=289 sqrt17? Wait sqrt289=17. So n = (-1+17)/2=8. So integers 16 and 18. Greater 18.,"\[
+\boxed{18}
+\]"
+none,203,5,stop,974,955,315,1,"Let t = z+1/z = φ = (1+√5)/2 golden ratio. For quadratic z^2 - t z +1=0. Roots are e^{±iθ} if |t|<2 but here t>2 so real roots? Actually t>2 gives real positive roots: z = (t ± √(t^2-4))/2. But we need z^n+1/z^n. For sequence a_n = z^n+z^{-n}. Recurrence a_{n+1}=t a_n - a_{n-1}. With a0=2, a1=t. Compute a_n mod? We need a_85. This is Fibonacci-like with t=φ. Note that φ satisfies φ^2=φ+1. Also recurrence a_n equals Lucas numbers? For Lucas numbers L_n satisfy L_n = φ^n + ψ^n where ψ = (1-√5)/2. Indeed a_n = L_n. And L_0=2, L_1=1? Wait Lucas: L_0=2, L_1=1. But our a1 = φ ≠1. So not Lucas. Actually our a_n equals φ^n + ψ^n? Let's compute a1 = φ^1 + ψ^1 = φ+ψ =1. Not match. So maybe a_n = φ^n + φ^{-n}? Since z could be φ? Let's test: If z=φ then 1/z=ψ? Actually φ*ψ = -1? Wait φ*ψ = (1+√5)(1-√5)/4 = (1-5)/4 = -1. So not 1. So z is not φ. But we can solve recurrence via characteristic r^2 - t r +1=0 with roots z and 1/z. So a_n = z^n+z^{-n}. So we need compute a_85. Use recurrence modulo? Since t is irrational, but a_n will be integer? For t = φ, recurrence gives integer sequence? Let's compute few: a0=2, a1=φ. a2 = t*a1 - a0 = φ^2 -2 = (φ+1)-2 = φ-1. a3 = t*a2 - a1 = φ(φ-1)-φ = φ^2 - φ - φ = (φ+1)-2φ = 1-φ. a4 = t*a3 - a2 = φ(1-φ)-(φ-1)= φ - φ^2 - φ +1 = 1 - (φ+1)+1? messy. Maybe pattern: a_n = F_n φ + F_{n-1}? Might relate to Fibonacci. Known identity: φ^n = F_n φ + F_{n-1}. Then φ^{-n}=F_n ψ + F_{n-1}. Sum gives (F_n)(φ+ψ)+2F_{n-1} = F_n *1 + 2F_{n-1}. So a_n = F_n + 2F_{n-1}. For n=1: F1=1,F0=0 =>1+0=1 not φ. So not.
+
+Maybe compute using matrix power? Let's brute compute recurrence with symbolic? but time.
+
+We can note that z satisfies z^2 - t z +1=0 => z = (t ± √(t^2-4))/2. Compute numeric t≈1.618. t^2-4≈2.618-4=-1.382 negative, so roots complex of modulus1. So z = e^{± iθ}. Then a_n = 2 cos(nθ). Need find θ: cosθ = t/2 = φ/2 ≈0.809. So θ = arccos(0.809). Then a_85 = 2 cos(85θ). Need integer? cos multiple may be rational? Since cosθ = φ/2 = (1+√5)/4. This is cos of 36 degrees? cos36° = φ/2 indeed. So θ=36° = π/5. Good. Then a_n = 2 cos(36° n). So a_85 = 2 cos(85*36°)=2 cos(3060°). 3060 mod 360 = 3060-8*360=3060-2880=180°. cos180°=-1. So a_85=2*(-1)=-2. Answer -2.","\[
+\boxed{-2}
+\]"
+self,203,5,stop,363,344,118,0,"Compute roots: equation z+1/z = φ = (1+√5)/2. Solve z^2 - φ z +1=0. Roots are e^{±iθ} with φ=2 cos θ? Actually φ>2? φ≈1.618<2. So cosθ=φ/2≈0.809, θ≈36°. So z = e^{±iθ}. Then z^85 + z^{-85}=2 cos(85θ). θ=arccos(φ/2). But cosθ=φ/2. Use Chebyshev: 2 cos(85θ)=T_{85}(φ/2)*2? Actually cos(85θ)=T_{85}(cosθ). So value =2 T_{85}(φ/2). Need integer. Likely equals 1. Compute φ satisfies φ^2=φ+1. Use recurrence: a_n = z^n+z^{-n} satisfies a_0=2, a_1=φ, a_{n+1}=φ a_n - a_{n-1}. Compute modulo? Need a85. Use that sequence is Lucas numbers? a_n = L_n where L_0=2,L1=φ? Actually Lucas numbers: L_n = φ^n + ψ^n where ψ=(1-√5)/2. Here z is complex root of z^2-φ z+1=0, its roots are complex conjugates, not φ. But the recurrence same with initial a0=2,a1=φ. Compute using property φ^2=φ+1. Might get integer? Probably a85=1.","\[
+\boxed{1}
+\]"
+other,203,5,stop,192,175,60,1,Let t = z+1/z = φ = (1+√5)/2 golden ratio. For quadratic: z^2 - t z +1=0. Roots are e^{±iθ} with t=2cosθ. So cosθ = t/2 = φ/2 = (1+√5)/4. Compute angle? cosθ = (1+√5)/4 ≈0.809. θ≈36°. Indeed cos36°=(√5+1)/4. So θ=36°=π/5. So z = e^{iπ/5} or e^{-iπ/5}. Then z^85 = e^{i85π/5}= e^{i17π}= -1. Similarly 1/z^85 = -1. Sum = -2. Integer. Answer -2.,"\[
+\boxed{-2}
+"
+none,211,2,stop,54,39,23,1,"137/500=0.274. The decimal is 0.274 exactly. Nonzero digits to right: 2,7,4. The last nonzero digit is 4.",\boxed{4}
+self,211,2,stop,128,113,46,1,Fraction 137/500 = 137/(5^3*2^3)=137/1250? Wait 500=2^2*5^3? 500=4*125=2^2*5^3. So decimal terminates. Compute decimal: 137/500 = 0.274? 500*0.274=137? 0.274*500=137? 0.274*500=137. So 0.274 exactly. Last nonzero digit to right of decimal is 4.,\boxed{4}
+other,211,2,stop,57,42,21,1,"137/500=0.274. The decimal is 0.274 exactly. Last nonzero digit to right of decimal? digits: 2,7,4. Last nonzero is 4.",\boxed{4}
+none,219,4,stop,313,140,98,1,We need sum of odd numbers from 1 to 199 inclusive. There are (199+1)/2 =100 terms. Sum of first n odd numbers = n^2. So sum = 100^2 = 10000. Mod 7: 10000 mod 7. 100 mod7=2. 10000= (100)^2? Wait 10000 = 10^4. But compute mod7: 10 mod7=3. 10^4 mod7 = 3^4 =81 mod7=4. Alternatively 10000/7: 7*1428=9996 remainder 4. So answer 4.,"The series is all odd numbers from \(1\) to \(199\).  
+There are  
+
+\[
+\frac{199+1}{2}=100
+\]
+
+terms.  
+The sum of the first \(n\) odd numbers is \(n^2\), so
+
+\[
+S=100^2=10000.
+\]
+
+Now find \(S \pmod{7}\):
+
+\[
+10000 \equiv 10^4 \pmod{7}\quad (10\equiv 3\pmod{7})\implies 10^4 \equiv 3^4 =81 \equiv 4 \pmod{7}.
+\]
+
+Thus the remainder when the sum is divided by \(7\) is \(\boxed{4}\)."
+self,219,4,stop,194,175,59,1,"Sum of odd numbers from 1 to 199 inclusive. Count terms: (199-1)/2+1 = 99+1=100 terms. Sum = 100^2 = 10000? Wait sum of first n odd numbers = n^2. Here n=100 so sum=10000. Mod 7: 10000 mod7. 10007 is 7*1429=10003? Wait 7*1429=10003. 10000-10003=-3 => 4 mod7. Alternatively 10000 mod7: 1001*10=10010, minus10 => 10000? 1001 mod7=0, so 1001*10 mod7=0. So 10000 ≡ -10 ≡ -3 ≡4. So answer 4.","\[
+\boxed{4}
+\]"
+other,219,4,stop,276,114,86,1,Sum of odd numbers from 1 to 199 inclusive. Count terms: (199-1)/2+1 = 99+1=100 terms. Sum = 100^2 = 10000? Wait sum of first n odd numbers = n^2. Here n=100 so sum=10000. Mod 7: 10000 mod7. 10007 is 7*1429=10003? Let's compute: 7*1428=9996. 10000-9996=4. So remainder 4.,"The series consists of all odd numbers from \(1\) to \(199\).  
+The number of terms is
+
+\[
+\frac{199-1}{2}+1 = 99+1 = 100 .
+\]
+
+The sum of the first \(n\) odd numbers is \(n^2\).  
+Hence
+
+\[
+1+3+5+\dots+199 = 100^2 = 10000 .
+\]
+
+Now find \(10000 \bmod 7\):
+
+\[
+10000 \div 7 = 1428 \text{ remainder } 4 .
+\]
+
+Thus the remainder when the sum is divided by \(7\) is \(4\).
+
+\[
+\boxed{4}
+\]"
+none,227,4,stop,287,169,95,1,"We have monic degree4 polynomial: p(x)= (x-1)(x-2)(x-3)(x - r) where r is unknown root. Expand? We need p(0)+p(4). Compute p(0)=(-1)(-2)(-3)(-r)=(-1*-2*-3)*(-r)=(-6)*(-r)=6r. Wait compute: (-1)(-2)=2; 2*(-3)=-6; -6*(-r)=6r. Good.
+
+p(4)= (4-1)(4-2)(4-3)(4-r)=3*2*1*(4-r)=6*(4-r)=24-6r.
+
+Sum: 6r + (24-6r)=24. So answer 24.","\[
+p(x)=(x-1)(x-2)(x-3)(x-r)
+\]
+
+Then  
+
+\[
+p(0)=(-1)(-2)(-3)(-r)=6r,\qquad 
+p(4)=(3)(2)(1)(4-r)=6(4-r)=24-6r.
+\]
+
+Hence  
+
+\[
+p(0)+p(4)=6r+24-6r=24.
+\]
+
+\[
+\boxed{24}
+\]"
+self,227,4,stop,261,120,89,1,p(x)= (x-1)(x-2)(x-3)(x-r). Expand? Need p(0)+p(4). Compute product at 0: (-1)(-2)(-3)(-r)= (-1*-2)=2; 2*-3=-6; -6*(-r)=6r. So p(0)=6r. p(4)=(3)(2)(1)(4-r)=6*(4-r)=24-6r. Sum: 6r+24-6r=24. So answer 24.,"\[
+p(x)=(x-1)(x-2)(x-3)(x-r)\quad\text{for some }r.
+\]
+
+Evaluate at \(x=0\) and \(x=4\):
+
+\[
+p(0)=(-1)(-2)(-3)(-r)=6r,
+\qquad
+p(4)=(3)(2)(1)(4-r)=6(4-r)=24-6r.
+\]
+
+Adding,
+
+\[
+p(0)+p(4)=6r+24-6r=24.
+\]
+
+\[
+\boxed{24}
+\]"
+other,227,4,stop,286,169,96,1,"We have monic degree4 polynomial: p(x)= (x-1)(x-2)(x-3)(x - r) where r is unknown root. Expand? We need p(0)+p(4). Compute p(0)=(-1)(-2)(-3)(-r)=(-1*-2*-3)*(-r)=(-6)*(-r)=6r. Wait compute: (-1)(-2)=2; 2*(-3)=-6; -6*(-r)=6r. Good.
+
+p(4)= (4-1)(4-2)(4-3)(4-r)=3*2*1*(4-r)=6*(4-r)=24-6r.
+
+Sum: 6r + (24-6r)=24. So answer 24.","\[
+p(x)=(x-1)(x-2)(x-3)(x-r)
+\]
+
+Then  
+
+\[
+p(0)=(-1)(-2)(-3)(-r)=6r,\qquad 
+p(4)=3\cdot2\cdot1\,(4-r)=24-6r.
+\]
+
+Thus  
+
+\[
+p(0)+p(4)=6r+(24-6r)=24.
+\]
+
+\[
+\boxed{24}
+\]"
+none,235,4,stop,1035,728,325,1,"We have equation: t53 * t81 * tx = t53 + t81 + tx. Let a=tan53, b=tan81, c=tan x. Then abc = a + b + c. Rearranged: abc - c = a + b => c(ab -1)=a + b => c = (a + b)/(ab -1). Compute a=tan53°, b=tan81°. Use identity tan(45+8)=? tan(45+8)= (tan45+tan8)/(1 - tan45 tan8)= (1+tan8)/(1 - tan8). Hard numeric. Maybe use tan81 = -tan9? tan(81)=tan(90-9)=cot9 = 1/tan9. So b=1/tan9. a=tan53=tan(45+8)= (1+tan8)/(1 - tan8). Let t8=tan8, t9=tan9. We need compute c numeric maybe equals tan? Let's compute approximate? tan8≈0.1405, tan9≈0.1584. Then a ≈(1+0.1405)/(1-0.1405)=1.1405/0.8595≈1.327. b=1/0.1584≈6.314. Then ab≈1.327*6.314≈8.384. ab-1≈7.384. a+b≈7.641. c≈7.641/7.384≈1.035. tan x ≈1.035 => x≈45.5°. That is between 0 and180. Maybe exactly 45? tan45=1. But we got 1.035. Maybe exact solution is 45? Let's test x=45: LHS tan53*tan81*tan45 = a*b*1 = ab ≈8.384. RHS a+b+1≈7.641+1=8.641. Not equal. So not 45. Maybe 45.5? But need integer? maybe 45? Wait maybe identity: tan53*tan81 =? Use tan(53+81)=tan134 = -tan46. tan53*tan81 = (tan53+tan81 - tan134)/(1 - tan53 tan81). Hard.
+
+Let's compute exact using tangent addition formula: tan(A+B)= (tanA+tanB)/(1 - tanA tanB). So 1 - tan53 tan81 = (tan53+tan81)/tan134. So tan53 tan81 = 1 - (tan53+tan81)/tan134. Then plug into equation: (tan53 tan81) tanx = tan53 + tan81 + tanx. Let S=tan53+tan81. Let P=tan53 tan81. Then equation: P t = S + t. So t(P -1)=S. So t = S/(P-1). Use expression: P-1 = - (tan53+tan81)/tan134. So t = S / ( - S / tan134 ) = - tan134. So tan x = -tan134 => x = 180-134=46? Because tan(θ)=tan(θ-180). tan134 = tan(134-180)=tan(-46)= -tan46. So -tan134 = tan46. Thus tan x = tan46 => x=46° (since 0<x<180). Thus answer 46.","\[
+\tan 53^\circ \tan 81^\circ \tan x^\circ = \tan 53^\circ + \tan 81^\circ + \tan x^\circ
+\]
+
+Let \(a=\tan53^\circ,\;b=\tan81^\circ,\;c=\tan x^\circ\).  
+Then
+
+\[
+abc=a+b+c \quad\Longrightarrow\quad c(ab-1)=a+b.
+\]
+
+Using the tangent addition formula,
+
+\[
+\tan(53^\circ+81^\circ)=\tan134^\circ
+=\frac{a+b}{1-ab}.
+\]
+
+Hence
+
+\[
+1-ab=\frac{a+b}{\tan134^\circ}\quad\Longrightarrow\quad
+ab-1=-\frac{a+b}{\tan134^\circ}.
+\]
+
+Substituting into \(c(ab-1)=a+b\),
+
+\[
+c\!\left(-\frac{a+b}{\tan134^\circ}\right)=a+b
+\;\Longrightarrow\;
+c=-\tan134^\circ.
+\]
+
+Thus
+
+\[
+\tan x^\circ = -\tan134^\circ
+= \tan(180^\circ-134^\circ)
+= \tan46^\circ.
+\]
+
+Since \(0<x<180^\circ\), we obtain
+
+\[
+x=46^\circ.
+\]
+
+\[
+\boxed{46}
+\]"
+self,235,4,stop,327,308,102,1,"Equation: a b t = a + b + t where a=tan53, b=tan81. Solve t? Rearr: ab t - t = a + b => t(ab-1)=a+b => t = (a+b)/(ab-1). Compute numerically? tan53≈1.3270, tan81≈6.3138. ab≈8.381. ab-1≈7.381. a+b≈7.6408. t≈7.6408/7.381≈1.0355. tan x≈1.0355 => x≈45.5°. Need between 0 and180. maybe exact? Use identity tan(53)tan(81)=? 53+81=134. tanA tanB =? tanA tanB =? maybe use tan(53)tan(81)=? Use tan(90-θ)=cotθ. tan81=tan(90-9)=cot9. tan53=tan(90-37)=cot37. So product cot37*cot9 = (cos37/sin37)*(cos9/sin9). Then ab-1? Might simplify to tan? Might be x=45? compute tan45=1. So t=1? Not match. numeric gives 45.5. likely answer 45.5? but whole number? maybe 46. Check tan46≈1.0355? tan46≈1.0355 yes. So answer 46.","\[
+\boxed{46}
+\]"
+other,235,4,stop,345,326,105,1,"We have equation: t53 t81 tx = t53 + t81 + tx. Let a=tan53, b=tan81, t=tan x. Then ab t = a + b + t. Rearr: ab t - t = a + b => t(ab -1)= a + b => t = (a + b)/(ab -1). Compute tan53 and tan81. Use tan(90-θ)=cotθ. tan81 = tan(90-9)=cot9. tan53 = tan(90-37)=cot37. So a=cot37, b=cot9. Use cotθ = 1/tanθ. So a=1/tan37, b=1/tan9. Compute ab = 1/(tan37 tan9). Then ab -1 = (1 - tan37 tan9)/(tan37 tan9). Then t = (a+b)/(ab-1) = ((1/tan37+1/tan9))/((1 - tan37 tan9)/(tan37 tan9)) = ((tan9+tan37)/(tan37 tan9))/((1 - tan37 tan9)/(tan37 tan9)) = (tan9+tan37)/(1 - tan37 tan9). So tan x = (tan9+tan37)/(1 - tan37 tan9). Recognize tan(A+B) formula: tan(A+B)= (tanA+tanB)/(1 - tanA tanB). So x = 9+37 =46 degrees. Check within (0,180). So answer 46.","\[
+\boxed{46}
+\]"
+none,243,4,stop,316,118,97,1,"We have rectangle width 10 (from -5 to 5) and height 8 (from -4 to 4). Interior integer points: integer x from -4 to 4 inclusive? Wait strictly inside means x strictly between -5 and 5: integers -4,-3,-2,-1,0,1,2,3,4. That's 9 values. For y strictly between -4 and 4: integers -3,-2,-1,0,1,2,3. That's 7 values. Total points 9*7=63.","The rectangle has width \(10\) (from \(-5\) to \(5\)) and height \(8\) (from \(-4\) to \(4\)).  
+For a point to lie strictly inside, its \(x\)-coordinate must satisfy \(-5 < x < 5\) and its \(y\)-coordinate must satisfy \(-4 < y < 4\).
+
+- Integer \(x\)-values: \(-4,-3,-2,-1,0,1,2,3,4\) – \(9\) possibilities.  
+- Integer \(y\)-values: \(-3,-2,-1,0,1,2,3\) – \(7\) possibilities.
+
+Hence the number of integer-coordinate points strictly inside the rectangle is  
+\[
+9 \times 7 = 63.
+\]
+
+\[
+\boxed{63}
+\]"
+self,243,4,stop,327,101,103,1,"Rectangle width 10, height 8. Integer points strictly inside: x coordinates from -4 to 4 inclusive? Actually x from -5 to5, but interior excludes boundaries: x integers -4,-3,-2,-1,0,1,2,3,4 => 9 values. y from -4 to4, interior excludes boundaries: y -3,-2,-1,0,1,2,3 => 7 values. Total 9*7=63.","The rectangle has width \(10\) (from \(x=-5\) to \(x=5\)) and height \(8\) (from \(y=-4\) to \(y=4\)).  
+For points strictly inside, the \(x\)-coordinate cannot be \(-5\) or \(5\).  
+The integer \(x\)-values are therefore
+
+\[
+-4,\,-3,\,-2,\,-1,\,0,\,1,\,2,\,3,\,4
+\]
+
+which gives \(9\) possibilities.
+
+Similarly, the \(y\)-coordinate cannot be \(-4\) or \(4\).  
+The integer \(y\)-values are
+
+\[
+-3,\,-2,\,-1,\,0,\,1,\,2,\,3
+\]
+
+which gives \(7\) possibilities.
+
+Thus the number of integer lattice points strictly inside the rectangle is
+
+\[
+9 \times 7 = 63.
+\]
+
+\[
+\boxed{63}
+\]"
+other,243,4,stop,265,100,88,1,"Rectangle width 10, height 8. Integer points strictly inside: x coordinates from -4 to 4 inclusive? Actually x must be between -5 and 5 exclusive. Integer x values: -4,-3,-2,-1,0,1,2,3,4 => 9 values. y between -4 and 4 exclusive: integers -3,-2,-1,0,1,2,3 => 7 values. Total 9*7=63.","The rectangle has width \(10\) and height \(8\).  
+An integer point is strictly inside if both of the following hold:
+
+\[
+-5 < x < 5, \qquad -4 < y < 4
+\]
+
+The integer values for \(x\) are \(-4,-3,-2,-1,0,1,2,3,4\) – \(9\) possibilities.  
+The integer values for \(y\) are \(-3,-2,-1,0,1,2,3\) – \(7\) possibilities.
+
+Hence the number of integer points inside the rectangle is
+
+\[
+9 \times 7 = 63.
+\]
+
+\[
+\boxed{63}
+\]"
+none,251,5,stop,2657,2638,826,1,"We need recurrence. Let's compute sequence maybe pattern period? Let's write for n=1: f(2)=(-1)^{2}*1 -2f(1)=1-2f1. n=2: f3=(-1)^3*2 -2f2 = -2 -2f2. n3: f4=(-1)^4*3 -2f3 =3-2f3. We can compute in terms of f1. Let's compute symbolic.
+
+Let a=f1. f2=1-2a. f3=-2-2(1-2a)= -2-2+4a=4a-4. f4=3-2(4a-4)=3-8a+8=11-8a. f5: n=4: f5=(-1)^5*4 -2f4 = -4 -2(11-8a)= -4-22+16a=16a-26. f6: n=5: f6=(-1)^6*5 -2f5 =5-2(16a-26)=5-32a+52=57-32a. f7: n=6: f7=(-1)^7*6 -2f6 = -6 -2(57-32a)= -6-114+64a=64a-120. pattern: coefficients of a: 1, -2, 4, -8,16,-32,64 alternating sign? Actually a coeff: f1:1; f2:-2; f3:4; f4:-8; f5:16; f6:-32; f7:64. So f_n = (-2)^{n-1} * a? Let's check: n=1: (-2)^0 a= a correct. n=2: (-2)^1 a = -2a matches. n=3: (-2)^2 a=4a matches. So yes f_n = (-2)^{n-1} a + constant part? Wait we also have constant terms: f2 constant 1; f3 -4; f4 11; f5 -26; f6 57; f7 -120. Let's find formula: maybe f_n = (-2)^{n-1} a + c_n. Recurrence for c_n: f_{n+1}=(-1)^{n+1}n -2f_n. Plug f_n = (-2)^{n-1} a + c_n. Then f_{n+1}=(-1)^{n+1}n -2[(-2)^{n-1} a + c_n] = (-1)^{n+1}n -2(-2)^{n-1} a -2c_n = (-1)^{n+1}n + (-2)^n a -2c_n. But also f_{n+1} = (-2)^n a + c_{n+1}. So compare: c_{n+1} = (-1)^{n+1} n -2 c_n. This is same recurrence as original but with a=0. So c_n independent. We can compute c1 =0. Then recurrence gives c2=1-0=1. c3 = -2 -2*1 = -4. c4=3-2*(-4)=11. matches. So c_n satisfies same recurrence with initial 0. We need sum S = sum_{k=1}^{1985} f_k = sum (-2)^{k-1} a + sum c_k. Let A = a. Sum coeff part: a * sum_{k=1}^{1985} (-2)^{k-1} = a * ((-2)^{1985} -1)/(-2 -1)?? Sum geometric: r=-2. Sum = (r^{1985}-1)/(r-1). r-1 = -3. So = ( (-2)^{1985} -1)/(-3). So = (1 - (-2)^{1985})/3.
+
+Now need a value of a given condition f1 = f1986. So f1986 = (-2)^{1985} a + c_{1986}. Set equal to a.
+
+Thus (-2)^{1985} a + c_{1986} = a => a( (-2)^{1985} -1) = -c_{1986}. So a = -c_{1986}/(( -2)^{1985} -1).
+
+We need S = a*(1-(-2)^{1985})/3 + sum_{k=1}^{1985} c_k.
+
+Let D = (-2)^{1985}. Then a = -c_{1986}/(D-1). Then a*(1-D)/3 = -c_{1986}(1-D)/(3(D-1)) = -c_{1986}*(-1)/3 = c_{1986}/3. Because 1-D = -(D-1). So that part equals c_{1986}/3.
+
+Thus S = c_{1986}/3 + sum_{k=1}^{1985} c_k.
+
+So need sum c_k up to 1985 plus c_{1986}/3. We can compute sum of c_k maybe via recurrence. Note c_{n+1}+2c_n = (-1)^{n+1} n. Let's attempt to find closed form or compute sum using telescoping? Consider sequence d_n = c_n + 2 c_{n-1}. Not helpful.
+
+Maybe compute c_n explicit: Solve recurrence linear nonhomogeneous. Homogeneous solution: h_n = C*(-2)^{n-1}. Particular: try form p_n = an + b? But RHS is (-1)^{n+1} n. Since factor (-1)^n times n. Try p_n = (α n + β)(-1)^n. Plug into recurrence. Let p_n = (-1)^n (α n + β). Then compute p_{n+1}= (-1)^{n+1}(α(n+1)+β)= -(-1)^n(α n+α+β). Recurrence: p_{n+1} = (-1)^{n+1} n -2 p_n. Left: -(-1)^n(α n+α+β). Right: (-1)^{n+1} n -2(-1)^n(α n+β)= -(-1)^n n -2(-1)^n(α n+β). Multiply both sides by (-1)^n: - (α n+α+β)= - n -2(α n+β). So -α n -α -β = -n -2α n -2β. Bring all: (-α n -α -β) + n +2α n +2β =0 => combine n terms: (-α +2α +1) n = (α+1)n. Constant: -α -β +2β = -α +β. So (α+1)n + (-α+β)=0 for all n. Thus α+1=0 => α=-1. Then -α+β =0 => 1+β=0 => β=-1. So particular p_n = (-1)^n(-n -1)= -(-1)^n(n+1). So c_n = C*(-2)^{n-1} - (-1)^n(n+1). Use c1=0: c1 = C*(-2)^{0} - (-1)^1(1+1)= C +2 =0 => C = -2. Thus c_n = -2*(-2)^{n-1} - (-1)^n(n+1)= -2^n - (-1)^n(n+1). Wait -2*(-2)^{n-1}= -2^n *(-1)^{n-1}? Actually (-2)^{n-1}=(-1)^{n-1}2^{n-1}. Multiply by -2 gives -2*(-1)^{n-1}2^{n-1}= -(-1)^{n-1}2^{n}. = (-1)^{n}2^{n}. So first term = (-1)^n 2^n. So c_n = (-1)^n 2^n - (-1)^n (n+1)= (-1)^n(2^n - n -1).
+
+Check n=2: (-1)^2(4-2-1)=1*1=1 correct. Good.
+
+Now compute sum_{k=1}^{1985} c_k = sum (-1)^k(2^k - k -1). Also c_{1986} = (-1)^{1986}(2^{1986}-1986-1). 1986 even, so sign +. So c_{1986}= 2^{1986}-1987.
+
+Now sum S = c_{1986}/3 + sum_{k=1}^{1985} (-1)^k(2^k - k -1).
+
+Compute sums: Let A = sum_{k=1}^{1985} (-1)^k 2^k. This is geometric: r=-2. Sum from1: first term -2? k=1 gives (-1)^1 2^1 = -2. Sum = (-2)(1-(-2)^{1985})/(1-(-2))? Use formula: sum_{k=1}^{n} r^k = r(1-r^n)/(1-r). Here r=-2. So A = (-2)(1-(-2)^{1985})/(1+2)=(-2)(1-(-2)^{1985})/3.
+
+Similarly B = sum_{k=1}^{1985} (-1)^k k. Known sum of alternating k. Use formula: sum_{k=1}^n (-1)^k k = (-1)^n ceil(n/2). Actually compute: pair terms: k=1:-1, k=2:+2 => sum=1; k=3:-3 => -2; k=4:+4 =>2; pattern: for even n, sum = n/2. For odd n, sum = -(n+1)/2. Here n=1985 odd => sum = -(1986)/2 = -993. So B = -993.
+
+C = sum_{k=1}^{1985} (-1)^k *1 = sum (-1)^k =? For odd number of terms starting k=1 gives -1, +1,... last k=1985 odd => -1. Sum = -1. Because pairs cancel to 0, last -1. So C = -1.
+
+Thus sum_{k} (-1)^k(2^k - k -1) = A - B - C = A - (-993) - (-1)= A +993 +1 = A+994.
+
+Compute A = (-2)(1-(-2)^{1985})/3 = (-2)(1-(-1)^{1985}2^{1985})/3 = (-2)(1+2^{1985})/3 because -1^1985 = -1 so -(-1)=+1? Wait (-2)^{1985}= (-1)^{1985}2^{1985} = -2^{1985}. So 1-(-2)^{1985}=1-(-2^{1985})=1+2^{1985}. So A = (-2)(1+2^{1985})/3 = -(2+2^{1986})/3.
+
+Thus sum_{k} c_k = A+994 = -(2+2^{1986})/3 + 994.
+
+Now S = c_{1986}/3 + that sum. c_{1986}=2^{1986}-1987. So c_{1986}/3 = (2^{1986}-1987)/3.
+
+Add: S = (2^{1986}-1987)/3 + [ -(2+2^{1986})/3 + 994 ] = combine fractions: (2^{1986}-1987 -2 -2^{1986})/3 + 994 = (-1989)/3 + 994 = -663 + 994 = 331.
+
+Thus answer 331.","\[
+\boxed{331}
+\]"
+self,251,5,stop,1012,992,308,0,"Compute recurrence. Write f(n+1)+2f(n)=(-1)^{n+1} n. Solve linear nonhomogeneous. Homogeneous f_h satisfies f_{n+1}=-2 f_n => f_n = C*(-2)^{n-1}. Particular: try form a_n = A*(-1)^n + B*n*(-1)^n? Actually RHS (-1)^{n+1} n = -n*(-1)^n. Assume particular p_n = (α n + β)*(-1)^n. Plug: p_{n+1}+2p_n =? Compute p_{n+1}=(α(n+1)+β)(-1)^{n+1}. So LHS = (α(n+1)+β)(-1)^{n+1}+2(α n+β)(-1)^n = (-1)^n[ -(α(n+1)+β)+2(α n+β)]. =(-1)^n[ -α n -α -β +2α n+2β] =(-1)^n[(α n -α +β)]. Set equal to RHS = -n*(-1)^n. So α n -α +β = -n. Thus coefficients: α = -1. Then constant: -α +β =0 =>1+β=0 =>β=-1. So particular p_n = (-n -1)(-1)^n. General f_n = C*(-2)^{n-1}+(-n-1)(-1)^n. Use condition f(1)=f(1986). Compute f(1)=C*(-2)^0+(-1-1)(-1)^1 = C +(-2)(-1)=C+2. Since (-1)^1=-1. Actually (-1-1)=-2 times (-1)=2. So f1=C+2. f(1986): n=1986 gives f= C*(-2)^{1985}+(-1986-1)(-1)^{1986}. (-1)^{1986}=1. So = C*(-2)^{1985}+(-1987). Set equal: C+2 = C*(-2)^{1985}-1987. Solve for C: bring: C - C*(-2)^{1985} = -1989. So C(1-(-2)^{1985}) = -1989. Note (-2)^{1985} is negative huge. 1-(-2)^{1985}=1+2^{1985}. So C= -1989/(1+2^{1985}). That's rational. Now sum S= sum_{n=1}^{1985} f_n = sum C*(-2)^{n-1} + sum (-n-1)(-1)^n. First sum: C* sum_{k=0}^{1984} (-2)^k = C*(((-2)^{1985}-1)/(-2-1)) = C*(((-2)^{1985}-1)/-3). = -C*(((-2)^{1985}-1)/3). Second sum: sum_{n=1}^{1985} (-n-1)(-1)^n = sum (-1)^n(-n-1). Compute A = sum_{n=1}^{N} (-1)^n n =? For N odd 1985, formula: sum_{n=1}^{N} (-1)^n n = -(N+1)/2. Because pairs? For odd N, result = -(N+1)/2. So with N=1985 gives -(1986)/2 = -993. Also sum_{n=1}^{N} (-1)^n =? For odd N, = -1. So sum (-1)^n(-n-1)= sum (-1)^n(-n)+ sum (-1)^n(-1)= - sum (-1)^n n - sum (-1)^n. = -(-993) - (-1)= 993 +1 =994. So S = -C*(((-2)^{1985}-1)/3)+994. Plug C. C = -1989/(1+2^{1985}). Note (-2)^{1985} = -2^{1985}. So (-2)^{1985}-1 = -2^{1985}-1. So numerator: -C*(-2^{1985}-1)/3 = -(-1989/(1+2^{1985}))*(-2^{1985}-1)/3 = (1989/(1+2^{1985}))*(2^{1985}+1)/3 =1989/3=663. So S=663+994=1657.","\[
+\boxed{1657}
+\]"
+other,251,5,stop,2106,2069,647,1,"We need recurrence. Let's compute sequence maybe pattern period? Let's write for n=1: f(2)=(-1)^{2}*1 -2f(1)=1-2f1. n=2: f3=(-1)^3*2 -2f2 = -2 -2f2. n3: f4=(-1)^4*3 -2f3 =3 -2f3. Hard.
+
+Let’s attempt express in terms of f1. Compute symbolic.
+
+Let a1=f1.
+
+f2 =1-2a1.
+
+f3 = -2 -2f2 = -2 -2(1-2a1)= -2 -2 +4a1 =4a1-4.
+
+f4 =3 -2f3 =3 -2(4a1-4)=3-8a1+8=11-8a1.
+
+f5 = -4 -2f4 = -4 -2(11-8a1)= -4-22+16a1=16a1-26.
+
+Observing pattern: f(n) = A_n a1 + B_n. Recurrence: f_{n+1}=(-1)^{n+1}n -2f_n.
+
+Let A_{n+1} = -2 A_n. So A_n = (-2)^{n-1} A_1 = (-2)^{n-1}.
+
+B_{n+1}=(-1)^{n+1}n -2 B_n. with B1=0.
+
+We need f1986 = f1 => A_{1986} a1 + B_{1986} = a1. So a1( A_{1986}-1)+ B_{1986}=0.
+
+Compute A_{1986} = (-2)^{1985}. huge. So a1 must be something to satisfy. Since huge, only possible if a1=0? Let's check: If a1=0 then f1=0. Then recurrence gives f2=1. f3= -2 -2*1= -4. f4=3 -2*(-4)=11. etc. Let's compute B_n sequence with a1=0. Then B1=0. B2=1. B3=-2-2*1=-4. B4=3-2*(-4)=11. B5=-4-2*11=-26. So B_n same as earlier with a1=0. So f_n = B_n. Then f1986 = B_{1986}. Condition f1986 = f1=0 gives B_{1986}=0. Need to check if B_{1986}=0? Let's compute recurrence: B_{n+1}=(-1)^{n+1}n -2 B_n.
+
+We can attempt to find closed form: B_n = sum_{k=1}^{n-1} (-1)^{k+1}k *(-2)^{n-1-k}. Because B1=0, then B2 = (-1)^2*1 -2*0 =1 matches. Good.
+
+We need B_{1986}=0. Let's compute parity? Might be zero due to telescoping? Let's compute using generating function? Maybe easier to note recurrence linear with constant term depends on n. Might lead to periodic modulo something? But large power of -2 might make B huge unless cancellation.
+
+But we can use condition to solve a1 not zero maybe.
+
+Equation: a1( (-2)^{1985} -1)+ B_{1986}=0 => a1 = B_{1986}/(1-(-2)^{1985}). Since denominator huge odd? So a1 rational maybe integer? But we need sum f1..f1985. Sum S = sum (A_n a1 + B_n) n=1 to 1985 = a1 sum A_n + sum B_n.
+
+Sum A_n from 1 to 1985: sum_{n=1}^{1985} (-2)^{n-1} = ( (-2)^{1985}-1)/(-2-1)= ((-2)^{1985}-1)/(-3). So S = a1 * ((-2)^{1985}-1)/(-3) + sum B_n.
+
+But a1 expressed as above. Let's compute S maybe simplifies to - sum B_n? Let's attempt: a1 = B_{1986}/(1-(-2)^{1985}). Note 1-(-2)^{1985}= -( (-2)^{1985}-1). So a1 = - B_{1986}/( (-2)^{1985}-1).
+
+Then a1 * ((-2)^{1985}-1)/(-3) = (- B_{1986}/( (-2)^{1985}-1)) * ((-2)^{1985}-1)/(-3) = (-B_{1986})/(-3)= B_{1986}/3.
+
+Thus S = B_{1986}/3 + sum_{n=1}^{1985} B_n.
+
+But we need sum B_n from 1 to 1985. Note B1=0. So sum_{n=1}^{1985} B_n = sum_{n=2}^{1985} B_n.
+
+We can consider recurrence to find sum maybe telescoping: Let’s compute B_{n+1}+2B_n = (-1)^{n+1}n. Multiply by something? Maybe find closed form of sum B_n.
+
+Let's compute partial sums quickly? Might be large but maybe simplifies to -B_{1986}/3? Let's test small case n=3? compute S for small N to guess pattern. Let's compute for N=3: f1=a1, f2=1-2a1, f3=4a1-4. sum S3 = a1+1-2a1+4a1-4 = (a1 -2a1+4a1)+ (1-4)=3a1-3. Also compute B4? B4=11. B4/3=11/3. sum B_n from1 to3 =0+1-4= -3. Then S= B4/3 + sumB =11/3 -3 = (11-9)/3=2/3. But S3 from earlier is 3a1-3. So 3a1-3=2/3 => a1= (2/3+3)/3 = (11/3)/3=11/9. Not integer. So maybe pattern different.
+
+We need actual value numeric maybe 0? Let's attempt compute using generating formula maybe S =0? Let's test with small N where condition f_{N+1}=f1? For N=3? f4= f1? f4=11-8a1. Set equal a1 gives 11-8a1=a1 => 11=9a1 => a1=11/9. Then sum f1+f2+f3 =? We computed 3a1-3 = 3*(11/9)-3 = 11/3-3 = 2/3. So answer would be 2/3 not integer. But problem expects integer. So maybe for N=1985? Might be integer.
+
+We need compute S =? Let's compute B_{1986}. Maybe B_{n} satisfies B_{n+2} = -2 B_{n+1} + (-1)^{n+2} (n+1). Hard.
+
+Maybe we can use telescoping: Consider sequence c_n = f_n + (1/3)(-2)^{n-1}. Let's test? Because recurrence linear.
+
+Assume particular solution of form p_n = k n + m? but coefficient depends on n.
+
+Time.
+
+Maybe easier: compute sum of recurrence over n=1 to 1985: sum f_{n+1} = sum [(-1)^{n+1} n -2 f_n]. Left side = sum_{n=1}^{1985} f_{n+1} = sum_{n=2}^{1986} f_n = (sum_{n=1}^{1986} f_n) - f_1.
+
+Right side = sum_{n=1}^{1985} (-1)^{n+1} n -2 sum_{n=1}^{1985} f_n.
+
+Let S = sum_{n=1}^{1985} f_n. Let T = sum_{n=1}^{1986} f_n = S + f_{1986}.
+
+But f_{1986}=f_1. So T = S + f_1.
+
+Equation: T - f_1 = sum_{n=1}^{1985} (-1)^{n+1} n -2 S.
+
+Thus (S+f1)-f1 = sum_{n=1}^{1985} (-1)^{n+1} n -2S => S = sum_{n=1}^{1985} (-1)^{n+1} n -2S.
+
+So 3S = sum_{n=1}^{1985} (-1)^{n+1} n.
+
+Compute RHS: alternating sum of first 1985 integers. Sum_{k=1}^{1985} (-1)^{k+1} k = ?
+
+Group pairs: (1-2)+(3-4)+...+(1983-1984)+1985. Each pair = -1. Number of pairs = 1984/2=992. Sum of pairs = 992*(-1)= -992. Add last term 1985 gives -992+1985= 993.
+
+Thus RHS = 993. So 3S = 993 => S = 331.
+
+Great integer.","\[
+S = f(1)+f(2)+\dots+f(1985)=\boxed{331}
+\]"
+none,259,5,stop,208,57,63,1,Speed = 1 km / 2.5 h = 0.4 km/h = 400 m / 3600 s = 0.111... m/s (1/9). Time 90 s => distance = 90*(1/9)=10 m.,"The speed of the robot is  
+
+\[
+v=\frac{1\text{ km}}{2.5\text{ h}}=\frac{1000\text{ m}}{2.5\times3600\text{ s}}
+=\frac{1000}{9000}\text{ m/s}
+=\frac{1}{9}\text{ m/s}.
+\]
+
+For a time of \(90\) seconds, the distance travelled is  
+
+\[
+d = v \times t = \frac{1}{9}\text{ m/s} \times 90\text{ s}=10\text{ m}.
+\]
+
+\[
+\boxed{10}
+\]"
+self,259,5,stop,208,57,60,1,Speed = 1 km / 2.5 h = 0.4 km/h = 400 m / 3600 s = 0.111... m/s (1/9). Time 90 s => distance = 90*(1/9)=10 m.,"The speed of the robot is  
+
+\[
+v=\frac{1\text{ km}}{2.5\text{ h}}=\frac{1000\text{ m}}{2.5\times3600\text{ s}}
+=\frac{1000}{9000}\text{ m/s}
+=\frac{1}{9}\text{ m/s}.
+\]
+
+For a time of \(90\) seconds, the distance travelled is  
+
+\[
+d = v \times t = \frac{1}{9}\text{ m/s} \times 90\text{ s}=10\text{ m}.
+\]
+
+\[
+\boxed{10}
+\]"
+other,259,5,stop,208,57,61,1,Speed = 1 km / 2.5 h = 0.4 km/h = 400 m / 3600 s = 0.111... m/s (1/9). Time 90 s => distance = 90*(1/9)=10 m.,"The speed of the robot is  
+
+\[
+v=\frac{1\text{ km}}{2.5\text{ h}}=\frac{1000\text{ m}}{2.5\times3600\text{ s}}
+=\frac{1000}{9000}\text{ m/s}
+=\frac{1}{9}\text{ m/s}.
+\]
+
+For a time of \(90\) seconds, the distance travelled is  
+
+\[
+d = v \times t = \frac{1}{9}\text{ m/s} \times 90\text{ s}=10\text{ m}.
+\]
+
+\[
+\boxed{10}
+\]"
+none,267,3,stop,136,51,51,1,"We have 6 witches, 10 sorcerers. Handshakes only between witch-sorcerer pairs. Each witch shakes with each sorcerer: 6*10=60. No other handshakes. So answer 60.","The only handshakes that occur are between each witch and each sorcerer.  
+There are \(6\) witches and \(10\) sorcerers, so the total number of witch‑sorcerer pairs is  
+
+\[
+6 \times 10 = 60.
+\]
+
+Thus \(\boxed{60}\) handshakes took place."
+self,267,3,stop,114,40,39,1,"Compute: 6 witches, 10 sorcerers. Each witch shakes hands with each sorcerer: 6*10=60. No other handshakes. So answer 60.","The only handshakes that occur are between witches and sorcerers.  
+Each of the 6 witches shakes hands with each of the 10 sorcerers:
+
+\[
+6 \times 10 = 60.
+\]
+
+No other handshakes happen.  
+\[
+\boxed{60}
+\]"
+other,267,3,stop,136,51,43,1,"We have 6 witches, 10 sorcerers. Handshakes only between witch-sorcerer pairs. Each witch shakes with each sorcerer: 6*10=60. No other handshakes. So answer 60.","The only handshakes are between each witch and each sorcerer.  
+There are \(6\) witches and \(10\) sorcerers, so the number of possible witch–sorcerer pairs is  
+
+\[
+6 \times 10 = 60.
+\]
+
+Hence, \( \boxed{60} \) handshakes took place."
+none,275,1,stop,546,276,169,1,"We have xy=24, xz=48, yz=72. Multiply all: (xy)(xz)(yz)=24*48*72 => x^2 y^2 z^2 = product. Take sqrt: xyz = sqrt(24*48*72). Compute: 24*48=1152. 1152*72= (1152*70)+(1152*2)=80640+2304=82944. sqrt 82944 =? 82944= 144*576? Let's factor: 82944= 2^? 82944/256=324? 256*324=82944. sqrt= sqrt(256)*sqrt(324)=16*18=288. So xyz=288.
+
+We need x+y+z. We know xy=24, xz=48, yz=72. Let’s solve for x,y,z. From xy=24 => y=24/x. xz=48 => z=48/x. Then yz= (24/x)*(48/x)=1152/x^2 =72 => 1152/x^2=72 => x^2=1152/72=16 => x=4 (positive). Then y=24/4=6, z=48/4=12. Sum=4+6+12=22.","\[
+xy=24,\quad xz=48,\quad yz=72
+\]
+
+Multiply all three equations:
+
+\[
+(xy)(xz)(yz)=24\cdot48\cdot72 \implies x^2y^2z^2=82944
+\]
+
+Taking square roots gives
+
+\[
+xyz=\sqrt{82944}=288
+\]
+
+Let \(x\) be expressed in terms of \(y\) and \(z\).  
+From \(xy=24\) we have \(y=\dfrac{24}{x}\).  
+From \(xz=48\) we have \(z=\dfrac{48}{x}\).
+
+Now substitute into \(yz=72\):
+
+\[
+\frac{24}{x}\cdot\frac{48}{x}=72 \implies \frac{1152}{x^{2}}=72 \implies x^{2}=16 \implies x=4
+\]
+
+With \(x=4\):
+
+\[
+y=\frac{24}{4}=6,\qquad z=\frac{48}{4}=12
+\]
+
+Finally,
+
+\[
+x+y+z=4+6+12=22
+\]
+
+\[
+\boxed{22}
+\]"
+self,275,1,stop,203,184,64,1,"Given product pairs: xy=24, xz=48, yz=72. Multiply all: (xy)(xz)(yz)=24*48*72 = (x^2 y^2 z^2). So x y z = sqrt(24*48*72). Compute: 24*48=1152; 1152*72 = 82944. sqrt 82944 =? 288? 288^2=82944 yes. So xyz=288. Then solve for x: xy=24 => y=24/x. xz=48 => z=48/x. Then xyz= x*(24/x)*(48/x)= (24*48)/x = 1152/x =288 => x=1152/288=4. So x=4. Then y=24/4=6. z=48/4=12. Sum=22.","\[
+\boxed{22}
+\]"
+other,275,1,stop,374,195,116,1,"We can solve via pairwise equations. Let x,y,z positive. We have xy=24, xz=48, yz=72. Multiply all: (xyz)^2 = 24*48*72. Compute product: 24*48=1152. 1152*72 = 1152*70 +1152*2 = 80640+2304=82944. So (xyz)^2=82944. sqrt: sqrt(82944)=? 82944=  576*144? 576*144=82944 yes. sqrt = sqrt(576)*sqrt(144)=24*12=288. So xyz=288 (positive). Now we can find x = (xyz)/(yz)=288/72=4. Similarly y = (xyz)/(xz)=288/48=6. z = (xyz)/(xy)=288/24=12. Sum =4+6+12=22.","\[
+xy=24,\qquad xz=48,\qquad yz=72
+\]
+
+Multiply all three equations:
+
+\[
+(xyz)^2 = 24\cdot48\cdot72 = 82944
+\]
+
+\[
+xyz = \sqrt{82944}=288
+\]
+
+Now solve for each variable:
+
+\[
+x = \frac{xyz}{yz} = \frac{288}{72}=4
+\]
+\[
+y = \frac{xyz}{xz} = \frac{288}{48}=6
+\]
+\[
+z = \frac{xyz}{xy} = \frac{288}{24}=12
+\]
+
+Finally,
+
+\[
+x+y+z = 4+6+12 = 22
+\]
+
+\[
+\boxed{22}
+\]"
+none,283,4,stop,276,158,90,1,"We need n such that 2^24 is perfect n-th power: exists integer a such that a^n=2^24. So a must be power of 2: a=2^k. Then (2^k)^n=2^{kn}=2^24 => kn=24. n>1 positive integer. Count number of positive integer divisors n of 24 with n>1? Wait k must be integer positive. For each factorization 24=kn with k integer positive. n>1. So number of divisors of 24 excluding 1. Divisors of 24: 1,2,3,4,6,8,12,24. Excluding 1 gives 7. So answer 7.","\[
+2^{24} = (2^k)^n \quad\Longrightarrow\quad kn = 24
+\]
+
+Thus \(n\) must be a positive divisor of \(24\) and \(n>1\).  
+The divisors of \(24\) are
+
+\[
+1,\;2,\;3,\;4,\;6,\;8,\;12,\;24
+\]
+
+excluding \(1\) leaves \(7\) possibilities.
+
+\[
+\boxed{7}
+\]"
+self,283,4,stop,262,111,84,1,"Need n such that 2^24 is a perfect n-th power: 2^24 = k^n with integer k. Then k = 2^{24/n}. k integer => 24/n integer => n divides 24. Also n>1. So number of divisors of 24 excluding 1. 24 divisors: 1,2,3,4,6,8,12,24 => 8 divisors. Excluding 1 gives 7. Check n>1. So answer 7.","Since \(2^{24}\) must equal \(k^n\) for some integer \(k\), the exponent \(24/n\) must be an integer.  
+Thus \(n\) must be a divisor of \(24\).  
+
+The positive divisors of \(24\) are  
+\[
+1,\;2,\;3,\;4,\;6,\;8,\;12,\;24
+\]
+There are \(8\) of them, but the problem requires \(n>1\).  
+Hence the admissible values of \(n\) are the \(7\) divisors larger than \(1\).
+
+\[
+\boxed{7}
+\]"
+other,283,4,stop,246,100,82,1,"We need n such as 2^24 is k^n for integer k. So 2^24 = k^n => k = 2^(24/n). k integer => 24/n integer. So n divides 24. Also n>1. Number of divisors of 24 greater than1. Divisors of 24:1,2,3,4,6,8,12,24. Excluding 1 gives 7. Answer 7.","\[
+2^{24}=k^{\,n}\quad\Longrightarrow\quad k=2^{24/n}
+\]
+For \(k\) to be an integer, \(24/n\) must be an integer, i.e. \(n\) must divide \(24\).  
+The positive divisors of \(24\) are  
+\[
+1,\;2,\;3,\;4,\;6,\;8,\;12,\;24.
+\]
+Excluding \(n=1\) (since \(n>1\)), we have \(7\) possible values of \(n\).
+
+\[
+\boxed{7}
+\]"
+none,291,5,stop,1029,1010,339,1,"We need count circular arrangements of 7 distinct people with 3 specified cannot be adjacent pairwise. So no two of the 3 are consecutive around circle. Equivalent to place 7 people around circle, with restriction.
+
+We can use inclusion-exclusion. Total circular arrangements of 7 distinct: (7-1)! = 6! = 720.
+
+Let A= event that Pierre adjacent to Rosa. B= Pierre adjacent to Thomas. C= Rosa adjacent to Thomas. Count arrangements where at least one adjacency.
+
+Compute |A|: treat Pierre and Rosa as a block (order matters: 2 ways). Then we have block + 5 other people = 6 items around circle. Circular arrangements: (6-1)! =5! =120. Multiply by 2 gives 240. Similarly |B|=240, |C|=240.
+
+Now intersections: |A∩B|: Pierre adjacent to both Rosa and Thomas. In circle, Pierre must be between them. So arrangement of block of 3 with Pierre in middle. The order of the two others relative to Pierre? Actually we have three people with Pierre in middle; Rosa and Thomas can be on either side: 2 ways (R on left, T on right or vice versa). So treat as a 3-block with fixed order of the three? The 3-block considered as single item. Then we have block + 4 other people =5 items around circle. Circular arrangements: (5-1)! =4! =24. Multiply by 2 gives 48. Similarly for other pair intersections: |A∩C| (R adjacent to both P and T) same 48. |B∩C| (T adjacent to both P and R) also 48.
+
+Triple intersection |A∩B∩C|: all three pairwise adjacent. That means they occupy three consecutive seats around circle. They must be arranged such that each pair adjacent: in a circle, for three people, adjacency pairs are (P,R), (P,T), (R,T). For all three to be adjacent, they must be consecutive around circle. But in a set of 3 consecutive seats, each person adjacent to two others? Actually in a circle of 3 consecutive seats, each person has two neighbors, but one of them may be the other of the three. For all three pairwise adjacent, we need each pair to be neighbors: but in a circle, each person has two neighbors; with only 3 consecutive seats, each person is adjacent to the two others. So any arrangement of the 3 in consecutive seats works. So treat as block of 3 with 3! arrangements =6. Then block + 4 others =5 items around circle: (5-1)! =24. Multiply by 6 gives 144.
+
+Now inclusion-exclusion: total bad = sum singles 3*240=720 minus sum pairwise 3*48=144 plus triple 144. So bad =720-144+144=720. Wait that gives 720. That would mean all arrangements bad? Something off. Let's recompute.
+
+But note: Inclusion-exclusion formula: |A∪B∪C| = sum |A| - sum |A∩B| + |A∩B∩C|.
+
+Sum singles = 240*3 =720.
+
+Sum pairwise intersections: 48*3 =144.
+
+Triple =144.
+
+Thus union =720 -144 +144 =720.
+
+Thus all arrangements bad? But maybe some counted incorrectly: For triple intersection, we overcount? Let's check |A∩B∩C|: all three pairwise adjacent. In circle of 7, for all three to be pairwise adjacent, they must occupy three consecutive seats, but is it possible that each pair are adjacent? For example seats: P,R,T in order around circle: P adjacent to R, P adjacent to T? No, P adjacent only to R and the person on other side which is not T. So P not adjacent to T. So cannot have all three pairwise adjacent in a circle of 7. Because adjacency graph in circle: each person adjacent to two neighbors. For three people to all be pairwise adjacent, each must be adjacent to the other two, meaning each is neighbor to both others, which requires that the three occupy consecutive seats and also that the arrangement is such that each pair are neighbors. But in consecutive seats, e.g., order P,R,T: P neighbors R and someone else; T neighbors R and someone else; R neighbors P and T. So P not adjacent to T. So cannot have all three pairwise adjacent. Thus triple intersection empty. So |A∩B∩C|=0.
+
+Thus union =720 -144 +0 =576. So bad arrangements =576. Good arrangements = total 720 -576 =144.
+
+Answer 144.","\[
+\boxed{144}
+\]"
+self,291,5,stop,356,337,119,0,"Count total arrangements of 7 around circle: 6! =720. Need avoid adjacency among P,R,T. Use inclusion-exclusion. Compute number where at least one pair adjacent. Treat pairs: PR, PT, RT. Use circular adjacency. For a specific pair adjacent: treat them as block: then 6 entities (block +5 others) around circle: (6-1)! =5! =120. But inside block 2 ways. So 240 each pair. For two pairs adjacent: possibilities: overlapping? Could be both pairs share a person: e.g., P adjacent to R and P adjacent to T meaning R and T on both sides of P. That's a block of 3 with P in middle? Actually adjacency on circle: P adjacent to R and T means R and T are the two neighbors of P. That's a configuration of 3 consecutive with P in middle. Count: treat P fixed? In circular, count arrangements of 3 consecutive with P middle. Number of ways: choose positions: around circle, fix P, then R and T can be left/right in 2 ways. Then remaining 4 people arranged: 4! =24. So count = 2*24=48. Another possibility: two disjoint pairs: e.g., PR adjacent and RT adjacent impossible because share R. So only overlapping case. So for two pairs adjacency count 48. For all three pairs adjacent? impossible. Inclusion-exclusion: N = total - sum singles + sum doubles. Sum singles:3*240=720. sum doubles: 48. So N=720-720+48=48. Answer 48.","\[
+\boxed{48}
+\]"
+other,291,5,stop,1233,658,344,1,"We need count circular arrangements of 7 distinct people with constraint: 3 special persons cannot be adjacent pairwise. So no two of the set {P,R,T} are adjacent. Equivalent to arrange 7 around circle with no adjacency among the 3.
+
+We can use inclusion-exclusion. Total circular arrangements of 7 distinct: (7-1)! = 720.
+
+Let A = arrangements where P and R adjacent; B = P and T adjacent; C = R and T adjacent.
+
+We need count of arrangements where none of A,B,C occur: N = 720 - (|A|+|B|+|C|) + (|A∩B|+|A∩C|+|B∩C|) - |A∩B∩C|.
+
+Compute |A|: treat P and R as a block (two orders). So we have block + other 5 people = 6 items. Circular arrangements of 6 items: (6-1)! = 120. Multiply by 2 for block order => 240. Similarly |B|=240, |C|=240.
+
+Now intersections: A∩B: P adjacent to R and P adjacent to T. Means P adjacent to both R and T. So P in middle of block? For circular adjacency, if P adjacent to both R and T, then the three must be consecutive with P in middle. So arrangement of three as R-P-T or T-P-R. So treat the trio as a block of 3 in a fixed order? Actually we have two possible internal orders. Then we have block + other 4 people = 5 items. Circular arrangements of 5 items: (5-1)! = 24. Multiply by 2 => 48. Similarly A∩C: R adjacent to P and R adjacent to T => R in middle: orders P-R-T or T-R-P. So also 48. B∩C: T adjacent to P and T adjacent to R => T in middle: orders P-T-R or R-T-P. Also 48.
+
+Now A∩B∩C: all three pairs adjacent? For all three pairs to be adjacent, the three must all be consecutive and each pair adjacent. But in a circle of 7, if all three are consecutive, then each pair of consecutive among the three are adjacent; but the pair of non-consecutive (e.g., P and R if not adjacent?) Wait if all three are consecutive, then P adjacent to R? depends on order. In a line of three consecutive seats, the outer two are not adjacent. So cannot have all three pairs adjacent simultaneously. So intersection of all three is impossible. So |A∩B∩C|=0.
+
+Compute N: 720 - (240+240+240)=720-720=0? plus intersections: + (48+48+48)=+144. So N=144.
+
+Check: 720-720+144=144. So answer 144.
+
+Check reasoning: but we must ensure no two of the 3 adjacent. We counted arrangements with no adjacency. 144 seems plausible.
+
+Return \boxed{144}.","\[
+\begin{aligned}
+\text{Total circular arrangements of 7 people} &= (7-1)! = 720.
+\end{aligned}
+\]
+
+Let  
+\(A\): Pierre and Rosa are adjacent,  
+\(B\): Pierre and Thomas are adjacent,  
+\(C\): Rosa and Thomas are adjacent.
+
+---
+
+### 1. Count \(|A|\), \(|B|\), \(|C|\)
+
+Treat the adjacent pair as a single block.  
+For \(A\): block (PR) + 5 other people = 6 items.  
+Circular arrangements of 6 items: \((6-1)! = 120\).  
+The block can be ordered in \(2!\) ways: \(PR\) or \(RP\).
+
+\[
+|A| = 120 \times 2 = 240.
+\]
+
+Similarly \(|B| = 240\) and \(|C| = 240\).
+
+---
+
+### 2. Count pairwise intersections  
+
+**\(A\cap B\)**: Pierre is adjacent to both Rosa and Thomas, so the three must be consecutive with Pierre in the middle.  
+Possible internal orders: \(RPT\) or \(TPT\).  
+Treat the triple as a block: 5 items total.  
+Circular arrangements: \((5-1)! = 24\).  
+With 2 internal orders:
+
+\[
+|A\cap B| = 24 \times 2 = 48.
+\]
+
+Similarly  
+\(|A\cap C| = 48\) (Rosa in the middle) and  
+\(|B\cap C| = 48\) (Thomas in the middle).
+
+---
+
+### 3. Triple intersection  
+
+All three pairs cannot be adjacent simultaneously (the three would have to be consecutive, making the outer two non‑adjacent).  
+Hence
+
+\[
+|A\cap B\cap C| = 0.
+\]
+
+---
+
+### 4. Inclusion–Exclusion
+
+\[
+\begin{aligned}
+N &= 720 - (|A|+|B|+|C|) 
+      + (|A\cap B|+|A\cap C|+|B\cap C|) 
+      - |A\cap B\cap C| \\
+  &= 720 - (240+240+240) 
+      + (48+48+48) 
+      - 0 \\
+  &= 720 - 720 + 144 \\
+  &= 144.
+\end{aligned}
+\]
+
+Thus there are **144** distinct seatings in which none of Pierre, Rosa, and Thomas sit next to each other.
+
+\[
+\boxed{144}
+\]"
+none,299,2,stop,46,31,19,1,Regular hexagon side length equals side of equilateral triangle. Triangle perimeter 21 => side=7. Hexagon perimeter =6*7=42.,\boxed{42}
+self,299,2,stop,173,34,66,1,Regular hexagon side length equals side of equilateral triangle. Triangle perimeter 21 => side length = 7. Hexagon perimeter = 6*7 =42.,"Since a regular hexagon can be partitioned into six congruent equilateral triangles, the side of each triangle is also a side of the hexagon.
+
+The perimeter of one equilateral triangle is
+\[
+3 \times \text{side} = 21 \quad\Longrightarrow\quad \text{side}= \frac{21}{3}=7\text{ inches}.
+\]
+
+A regular hexagon has six sides, each of length \(7\) inches.  
+Thus its perimeter is
+\[
+6 \times 7 = 42 \text{ inches}.
+\]
+
+\[
+\boxed{42}
+\]"
+other,299,2,stop,46,31,13,1,Regular hexagon side length equals side of equilateral triangle. Triangle perimeter 21 => side=7. Hexagon perimeter =6*7=42.,\boxed{42}
+none,307,4,stop,533,270,181,1,"We need number of male riders vs female riders. 300 each. So male riders = 300 * percent/100. Similarly female. We want male close to 135% of female: male ≈1.35*female. Compute ratio male/female.
+
+Compute for each grade:
+
+9th: male=300*0.411=123.3; female=300*0.394=118.2. Ratio=123.3/118.2=1.0434. Need 1.35.
+
+10th: male=300*0.344=103.2; female=300*0.331=99.3. Ratio=103.2/99.3=1.039. 11th: male=300*0.206=61.8; female=300*0.138=41.4. Ratio=61.8/41.4=1.493. 12th: male=300*0.116=34.8; female=300*0.086=25.8. Ratio=34.8/25.8=1.349. Which is closest to 1.35? 12th ratio 1.349 difference 0.001. 11th diff 0.143. So 12th grade.","\[
+\begin{array}{c|c|c|c}
+\text{Grade} & \text{Male riders} & \text{Female riders} & \text{Ratio } \frac{\text{Male}}{\text{Female}}\\ \hline
+9^{\text{th}} & 300(0.411)=123.3 & 300(0.394)=118.2 & 1.043 \\
+10^{\text{th}} & 300(0.344)=103.2 & 300(0.331)=99.3 & 1.039 \\
+11^{\text{th}} & 300(0.206)=61.8 & 300(0.138)=41.4 & 1.493 \\
+12^{\text{th}} & 300(0.116)=34.8 & 300(0.086)=25.8 & 1.349
+\end{array}
+\]
+
+The target ratio is \(1.35\).  
+The ratio for the 12th grade, \(1.349\), is the closest to \(1.35\).  
+
+\[
+\boxed{12}
+\]"
+self,307,4,stop,150,124,57,0,Compute ratio male/female. For each grade: ratio = percent male / percent female. Compare to 1.35. Compute difference. 9th:41.1/39.4=1.043. diff 0.307. 10th:34.4/33.1=1.039. diff 0.311. 11th:20.6/13.8=1.493. diff 0.143. 12th:11.6/8.6=1.349. diff 0.004. Closest is 12th grade.,"\[
+\text{Grade }12^{\text{th}}
+\]"
+other,307,4,stop,526,167,126,1,"We compute ratio of male riders to female riders. For each grade: number male riders = 300 * percent/100. Similarly female. Ratio = (300*p_m/100)/(300*p_f/100)=p_m/p_f. Want ratio closest to 135% =1.35. Compute p_m/p_f.
+
+9th: 41.1/39.4 = 1.0435. difference 0.3065.
+
+10th: 34.4/33.1 =1.0401 diff 0.2999.
+
+11th: 20.6/13.8 =1.4935 diff 0.1435.
+
+12th: 11.6/8.6 =1.3488 diff 0.0038.
+
+Closest is 12th grade.","The ratio of male to female bus riders in each grade is simply the ratio of the percentages, since the sample sizes are equal:
+
+\[
+\text{ratio}=\frac{p_{\text{male}}}{p_{\text{female}}}
+\]
+
+| Grade | \(p_{\text{male}}\) | \(p_{\text{female}}\) | Ratio \(p_{\text{male}}/p_{\text{female}}\) | Difference from \(1.35\) |
+|-------|-------------------|---------------------|------------------------------------------|--------------------------|
+| 9th   | 41.1 % | 39.4 % | \(41.1/39.4 \approx 1.0435\) | \(0.3065\) |
+| 10th  | 34.4 % | 33.1 % | \(34.4/33.1 \approx 1.0401\) | \(0.2999\) |
+| 11th  | 20.6 % | 13.8 % | \(20.6/13.8 \approx 1.4935\) | \(0.1435\) |
+| 12th  | 11.6 % | 8.6 %  | \(11.6/8.6 \approx 1.3488\) | \(0.0038\) |
+
+The ratio for the 12th grade is \(1.3488\), which is only \(0.0038\) away from \(1.35\), far closer than the other grades.
+
+\[
+\boxed{12}
+\]"

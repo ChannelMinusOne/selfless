@@ -46,3 +46,14 @@ For each model:
 
 - [Wait, We Don't Need to "Wait"!](https://arxiv.org/abs/2506.08343) (Wang et al. 2025) takes "wait", "hmm", "but", "check" and other such words away from reasoning models in the same way. Their thoughts get up to 27 to 51% shorter, depending on the models.
 - Whether a model can keep "I" out of its thoughts when it is told to is one of the tests in CoT-Control (Yueh-Han et al. 2026), also used in [The First Few Tokens Matter](https://arxiv.org/abs/2610.40939) (Van Deventer et al. 2026). There it is about obeying. Here the model isn't told anything, and we look at whether it still gets the answer.
+
+## How the guesses did
+
+gpt-oss 20B, added after the run:
+
+1. **Wrong.** 298 right became 274, 7.6 points fewer (4.5 to 11.1).
+2. **Right.** The thoughts got 32% shorter (21 to 41).
+3. **Right.** Without "it", "this" and "that" they got 5% shorter.
+4. **Wrong by the letter.** "You" went from 1 use to 4 in all. In none of them is the model talking about itself ("you need to cut off corners"). "One" went from 2.7 to 3.1 per 1,000 words, "the model" never came up.
+
+One change after we saw the answers, the same for every column: three answers came without the box, and now the number in the last formula counts. One was in the usual run, two in the run without a self.
