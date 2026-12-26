@@ -14,6 +14,12 @@ A reasoning model gets 314 maths problems, three times each, with the same seed:
 - **no self**: it can't write I, me, my, mine, myself, we, us, our, ours, ourselves, let or let's. Every token that is one of these words gets a probability of zero at every step, in the thoughts and in the answer. "Let" is on the list because "let me" and "let's" are the model talking to itself. A small i stays, it is a number.
 - **no it** (the check): it can't write it, its, itself, this, that, these, those, they, them, their, theirs, themselves. These are pronouns too, but none of them is the one who is talking. If any missing pronoun does the same as a missing "I", then it isn't about the self.
 
+Three models, all open, all small enough for a machine without a graphics card:
+
+- gpt-oss 20B (OpenAI, low reasoning effort). It thinks in short notes: "We need smallest positive rotation…"
+- LFM2.5 1.2B Thinking (Liquid AI). It chats with itself: "Okay, let me see. I need to find…"
+- DeepSeek-R1-Distill-Qwen-1.5B (DeepSeek). It chats too.
+
 Nothing about this is said to the model. The question is the problem, then "Put the final answer, a whole number, in \boxed{}."
 
 The problems are the 314 of MATH-500 whose answer is a whole number. Temperature 0.6, top_p 0.95, at most 6,000 tokens. An answer that is cut off there counts as wrong.
@@ -25,9 +31,11 @@ The problems are the 314 of MATH-500 whose answer is a whole number. Temperature
 3. The same two numbers for the check.
 4. What the model writes where the "I" would have been. No plan for this one, we just want to see.
 
-In the first small run gpt-oss 20B got 8 of 8 right both ways, and needed 352 tokens the usual way and 202 without a self. Eight problems prove nothing, and most of the difference came from one of them.
+In the first small run gpt-oss 20B got 8 of 8 right both ways, and needed 352 tokens the usual way and 202 without a self. Eight problems prove nothing, and most of the difference came from one of them. LFM2.5 got 7 of 8 both ways, with 2,511 and 2,190 tokens. DeepSeek's model wasn't in the small run.
 
 ## Our guesses
+
+For each model:
 
 1. Without a self the model gets as many right as before, give or take 3 points.
 2. Its thoughts get shorter, by 15% or more.
