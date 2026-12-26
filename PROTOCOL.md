@@ -36,6 +36,5 @@ In the first small run gpt-oss 20B got 8 of 8 right both ways, and needed 352 to
 
 ## Before us
 
-- [Wait, We Don't Need to "Wait"!](https://arxiv.org/abs/2506.08343) (Wang et al. 2025) takes "wait", "hmm" and other such words away from reasoning models in the same way. Their thoughts get 27 to 51% shorter.
-- [Selective Deficits in LLM Mental Self-Modeling](https://arxiv.org/abs/2603.26089) looks at how often models say "I" while they reason about what others know.
-- [The First Few Tokens Matter](https://arxiv.org/abs/2610.40939) uses "no first-person words" as one of its tests of whether a model can follow orders about its own thoughts.
+- [Wait, We Don't Need to "Wait"!](https://arxiv.org/abs/2506.08343) (Wang et al. 2025) takes "wait", "hmm", "but", "check" and other such words away from reasoning models in the same way. Their thoughts get up to 27 to 51% shorter, depending on the models.
+- Whether a model can keep "I" out of its thoughts when it is told to is one of the tests in CoT-Control (Yueh-Han et al. 2026), also used in [The First Few Tokens Matter](https://arxiv.org/abs/2610.40939) (Van Deventer et al. 2026). There it is about obeying. Here the model isn't told anything, and we look at whether it still gets the answer.
