@@ -1,0 +1,56 @@
+name: think
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "file names from models.json, with commas. Empty: all", default: "" }
+      parts: { description: "into how many machines each model's problems are split", default: "1" }
+      ask: { description: "options for think.py", default: "--first 8 --cuts none,self --minutes 15" }
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      jobs: ${{ steps.m.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: m
+        env: { ONLY: "${{ inputs.only }}", PARTS: "${{ inputs.parts }}" }
+        run: jq -c --arg only "$ONLY" --argjson parts "$PARTS" '[.[] | select($only == "" or ((.file) as $f | $only | split(",") | index($f))) | . as $m | range($parts) | {m:$m, k:.}] | "jobs=\(.)"' -r models.json >> "$GITHUB_OUTPUT"
+  think:
+    needs: list
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        j: ${{ fromJson(needs.list.outputs.jobs) }}
+    name: ${{ matrix.j.m.name }}, part ${{ matrix.j.k }}
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          URL: ${{ matrix.j.m.url }}
+          SUM: ${{ matrix.j.m.sum }}
+        run: |
+          curl -sSfL --retry 5 -o llama.tar.gz "https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-ubuntu-arm64.tar.gz"
+          echo "1c5379eb3ff660da4472248c08b17ea96bba4b433c4350ce69fe2aa017d7891b  llama.tar.gz" | sha256sum -c
+          mkdir llama && tar xzf llama.tar.gz -C llama --strip-components=1
+          curl -sSfL --retry 5 -o model.gguf "$URL"
+          echo "$SUM  model.gguf" | sha256sum -c
+      # Big models: no second copy of the weights in memory, or the machine runs out of it.
+      - env: { LLAMA_ARG_CACHE_RAM: "0", LLAMA_ARG_REPACK: "${{ matrix.j.m.gb < 9 }}", FILE: "${{ matrix.j.m.file }}", SET: "${{ matrix.j.m.set }}", ASK: "${{ inputs.ask }}", PART: "${{ matrix.j.k }}/${{ inputs.parts }}" }
+        run: |
+          S=$(find llama -name llama-server | head -1)
+          LD_LIBRARY_PATH=$(dirname "$S") "$S" -m model.gguf --jinja -np 4 -c 28672 -t 4 --port 8080 > server.log 2>&1 &
+          for i in $(seq 120); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
+          mkdir -p out
+          O="out/$FILE-${PART%%/*}.csv"
+          time python3 think.py ask http://127.0.0.1:8080 "$O" $ASK --part "$PART" --set "$SET" || (tail -40 server.log; exit 1)
+          python3 think.py count "$O"
+          python3 -c "
+          import csv, sys
+          csv.field_size_limit(10**9)
+          for r in list(csv.DictReader(open(sys.argv[1], encoding='utf-8')))[:6]: print('-----', r['cut'], 'problem', r['problem'], 'right', r['right'], r['tokens'], 'tokens'); print(r['thought'][:700])" "$O"
+      - uses: actions/upload-artifact@v4
+        with: { name: "think-${{ matrix.j.m.file }}-${{ matrix.j.k }}", path: out/ }
