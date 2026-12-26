@@ -94,12 +94,13 @@ def run():
                 time.sleep(5)
         m = a["choices"][0]
         answer, thought = m["message"].get("content") or "", m["message"].get("reasoning_content") or ""
-        return [c, p["n"], p["level"], m["finish_reason"], a["usage"]["completion_tokens"], round(time.time() - t), int(boxed(answer) == p["answer"]), thought, answer]
+        thinking = len(post(url + "/tokenize", dict(content=thought, add_special=False, parse_special=False))["tokens"])
+        return [c, p["n"], p["level"], m["finish_reason"], a["usage"]["completion_tokens"], thinking, round(time.time() - t), int(boxed(answer) == p["answer"]), thought, answer]
 
     start, made = time.time(), 0
     with ThreadPoolExecutor(4) as pool, open(out, "w", encoding="utf-8", newline="") as f:
         rows = csv.writer(f, lineterminator="\n")
-        rows.writerow(["cut", "problem", "level", "ended", "tokens", "seconds", "right", "thought", "answer"])
+        rows.writerow(["cut", "problem", "level", "ended", "tokens", "thinking", "seconds", "right", "thought", "answer"])
         for r in pool.map(ask, [(p, c) for p in problems for c in cuts]):
             if r:
                 rows.writerow(r)
@@ -132,7 +133,7 @@ def count():
         text = "\n".join(x["thought"] + "\n" + x["answer"] for x in r)
         w = WORD.findall(text)
         top[c] = Counter(x.lower() for x in w)
-        print(f"{c}: {len(r)} answers | right {sum(x['right'] == '1' for x in r) / len(r):.1%} | {sum(int(x['tokens']) for x in r) / len(r):.0f} tokens | cut off {sum(x['ended'] == 'length' for x in r)}"
+        print(f"{c}: {len(r)} answers | right {sum(x['right'] == '1' for x in r) / len(r):.1%} | {sum(int(x['tokens']) for x in r) / len(r):.0f} tokens, {sum(int(x['thinking']) for x in r) / len(r):.0f} of them thoughts | cut off {sum(x['ended'] == 'length' for x in r)}"
               f" | of 100 words: self {100 * said(text, CUTS['self']) / len(w):.2f}, other {100 * said(text, CUTS['other']) / len(w):.2f} | self words left {said(text, CUTS['self'])}, other words left {said(text, CUTS['other'])}")
     for c in top:
         print(c, ", ".join(f"{k} {100 * v / sum(top[c].values()):.1f}" for k, v in top[c].most_common(45)))

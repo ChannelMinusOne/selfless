@@ -1,0 +1,41 @@
+# The plan
+
+Written on 26 December 2026, after a first small run (8 problems, to see how fast the machines are and whether the ban holds) and before the main one.
+
+## The question
+
+François Fleuret asked it this morning: "Is the notion of self in a LLM 'internal discourse', that is the reasoning chains-of-thought, actually necessary? Does it help to operate more efficiently?" ([post](https://x.com/francoisfleuret/status/2136734345155232110))
+
+## What we do
+
+A reasoning model gets 314 maths problems, three times each, with the same seed:
+
+- **usual**: nothing is changed.
+- **no self**: it can't write I, me, my, mine, myself, we, us, our, ours, ourselves, let or let's. Every token that is one of these words gets a probability of zero at every step, in the thoughts and in the answer. "Let" is on the list because "let me" and "let's" are the model talking to itself. A small i stays, it is a number.
+- **no it** (the check): it can't write it, its, itself, this, that, these, those, they, them, their, theirs, themselves. These are pronouns too, but none of them is the one who is talking. If any missing pronoun does the same as a missing "I", then it isn't about the self.
+
+Nothing about this is said to the model. The question is the problem, then "Put the final answer, a whole number, in \boxed{}."
+
+The problems are the 314 of MATH-500 whose answer is a whole number. Temperature 0.6, top_p 0.95, at most 6,000 tokens. An answer that is cut off there counts as wrong.
+
+## What we look at
+
+1. How many answers are right: no self minus usual, on the same problems, with a 95% interval (bootstrap over problems).
+2. How long the thoughts are, in tokens: no self divided by usual, on the same problems.
+3. The same two numbers for the check.
+4. What the model writes where the "I" would have been. No plan for this one, we just want to see.
+
+In the first small run gpt-oss 20B got 8 of 8 right both ways, and needed 352 tokens the usual way and 202 without a self. Eight problems prove nothing, and most of the difference came from one of them.
+
+## Our guesses
+
+1. Without a self the model gets as many right as before, give or take 3 points.
+2. Its thoughts get shorter, by 15% or more.
+3. Without "it", "this" and "that" the thoughts don't get shorter by 15%.
+4. It doesn't start calling itself something else ("you", "one", "the model"): none of these words becomes three times as common.
+
+## Before us
+
+- [Wait, We Don't Need to "Wait"!](https://arxiv.org/abs/2506.08343) (Wang et al. 2025) takes "wait", "hmm" and other such words away from reasoning models in the same way. Their thoughts get 27 to 51% shorter.
+- [Selective Deficits in LLM Mental Self-Modeling](https://arxiv.org/abs/2603.26089) looks at how often models say "I" while they reason about what others know.
+- [The First Few Tokens Matter](https://arxiv.org/abs/2610.40939) uses "no first-person words" as one of its tests of whether a model can follow orders about its own thoughts.
