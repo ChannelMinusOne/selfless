@@ -3,7 +3,9 @@
     python look.py results/gpt-oss-20b*.csv"""
 import csv
 import glob
+import json
 import math
+import os
 import random
 import re
 import sys
@@ -16,10 +18,12 @@ rows = []
 for path in sorted(p for a in sys.argv[1:] for p in glob.glob(a)):
     with open(path, encoding="utf-8", newline="") as f:
         rows += csv.DictReader(f)
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "problems.json"), encoding="utf-8") as f:
+    known = {p["n"]: int(p["answer"]) for p in json.load(f)}
 by = defaultdict(dict)
 for r in rows:
     r["size"] = max(1, int(r["thinking"] if "thinking" in r else r["tokens"]))
-    r["ok"] = r["right"] == "1"
+    r["ok"] = think.boxed(r["answer"]) == known[int(r["problem"])]      # read again, so a better reader counts for every cut
     by[int(r["problem"])][r["cut"]] = r
 cuts = [c for c in think.CUTS if any(c in v for v in by.values())]
 full = {n: v for n, v in by.items() if all(c in v for c in cuts)}

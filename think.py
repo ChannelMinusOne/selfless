@@ -48,14 +48,26 @@ def tokens(url, words):
     return found
 
 
+def whole(b):
+    """The whole number a formula stands for, or None."""
+    b = re.sub(r"\\text\s*\{\s*([+-]?\d+)\s*\}", r"\1", b)
+    b = re.sub(r"\\text\s*\{[^{}]*\}(?:\^\{?\d\}?)?|\\[,!;:$% ]|\{,\}|[,\s$%]|\^\\circ|\^\{\\circ\}", "", b)
+    b = re.sub(r"\^\{(?:st|nd|rd|th)?\}", "", b)          # Grade 12^{th}
+    m = re.fullmatch(r"(?:[a-zA-Z]=)?([+-]?\d+)(?:\.0+)?", b)
+    return int(m[1]) if m else None
+
+
 def boxed(answer):
-    """The whole number in the last \\boxed{} of an answer, or None."""
-    for b in reversed(re.findall(r"\\boxed\s*\{((?:[^{}]|\{[^{}]*\})*)\}", answer)):
-        b = re.sub(r"\\text\s*\{\s*([+-]?\d+)\s*\}", r"\1", b)
-        b = re.sub(r"\\text\s*\{[^{}]*\}(?:\^\{?\d\}?)?|\\[,!;:$% ]|\{,\}|[,\s$%]|\^\\circ|\^\{\\circ\}", "", b)
-        m = re.fullmatch(r"(?:[a-zA-Z]=)?([+-]?\d+)(?:\.0+)?", b)
-        return int(m[1]) if m else None
-    return None
+    """The whole number in the last \\boxed{} of an answer. Without a box, the one in the last formula on its own line. Or None."""
+    for at in reversed([m.end() for m in re.finditer(r"\\boxed\s*\{", answer)]):
+        deep, end = 1, at
+        while end < len(answer) and deep:
+            deep += {"{": 1, "}": -1}.get(answer[end], 0)
+            end += 1
+        if not deep:
+            return whole(answer[at:end - 1])
+    lines = re.findall(r"\\\[(.*?)\\\]", answer, re.S)
+    return whole(lines[-1]) if lines else None
 
 
 def option(name, usual):
